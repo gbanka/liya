@@ -1,0 +1,37 @@
+# Publikuje gotowe pliki gry na GitHub Pages po każdej zmianie w gałęzi main.
+name: Publikacja gry
+
+on:
+  push:
+    branches: ['main']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Pobierz pliki gry
+        uses: actions/checkout@v7
+      - name: Przygotuj stronę
+        run: mkdir _site && cp -r index.html assets _site/
+      - name: Przekaż pliki do publikacji
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: ./_site
+      - name: Opublikuj na GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
