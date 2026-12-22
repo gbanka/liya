@@ -20,7 +20,7 @@ jobs:
       - name: Pobierz pliki gry
         uses: actions/checkout@v7
       - name: Przygotuj stronę
-        run: mkdir _site && cp -r index.html assets _site/
+        run: mkdir _site && cp -r index.html assets v2 _site/
       - name: Przekaż pliki do publikacji
         uses: actions/upload-pages-artifact@v5
         with:
