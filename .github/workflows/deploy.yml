@@ -14,15 +14,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  deploy:
+  package:
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Pobierz pliki gry
         uses: actions/checkout@v7
@@ -32,6 +25,18 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: ./_site
+
+  # Osobne zadanie, bo zaraz po wysłaniu plików publikacja czasem ich jeszcze nie widzi.
+  deploy:
+    needs: package
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Opublikuj na GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
