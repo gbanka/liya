@@ -1049,7 +1049,7 @@ var e=`{
      ],
      "who": "setnik",
      "text": "Za tym bagnem siedzi pan Wątłusz. Kupował od Kopyta nasze zboże i jeszcze się targował.",
-     "rain": true
+     "weather": "rain"
     },
     {
      "backdrop": "swamp",
@@ -1067,7 +1067,7 @@ var e=`{
      ],
      "who": "maciej",
      "text": "Tędy nikt nie chodzi po zmroku. Znaczy, chodzi, ale już nie człowiek.",
-     "rain": true
+     "weather": "rain"
     },
     {
      "backdrop": "swamp",
