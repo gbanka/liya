@@ -2926,7 +2926,6 @@ var e=`{
      "weapon": 10,
      "shield": 8
     },
-    "hunter": true,
     "tierLimit": 2
    },
    "boss": {
@@ -2961,7 +2960,7 @@ var e=`{
     },
     {
      "id": "potwor",
-     "text": "Zabij leszego: idź z Wiedźmoniuchem, bohaterem i wojskiem",
+     "text": "Zabij leszego: bohater, wojsko i Wiedźmoniuch razem",
      "when": {
       "kind": "slain",
       "beast": "leszy",
@@ -3016,7 +3015,24 @@ var e=`{
       {
        "kind": "say",
        "who": "zdzichu",
-       "text": "Na leszego potrzeba mnie i kilkunastu ludzi. Ja tnę, oni go zajmują. Umowa stoi, tylko im nie mówcie, na czym polega zajmowanie."
+       "text": "Na leszego potrzeba mnie i kilkunastu ludzi. Ja tnę, oni go zajmują. Zbierzcie wojsko, a ja tymczasem naostrzę miecz. I zjem."
+      }
+     ]
+    },
+    {
+     "id": "zdzichu",
+     "when": {
+      "kind": "goal",
+      "goal": "wojsko"
+     },
+     "effects": [
+      {
+       "kind": "hunter"
+      },
+      {
+       "kind": "say",
+       "who": "zdzichu",
+       "text": "Szesnastu, dobrze liczę? To ruszamy. Droga na wschód, a tam na lewo od smrodu."
       }
      ]
     },
@@ -3099,12 +3115,13 @@ var e=`{
    ],
    "intro": "las",
    "outro": "za-lasem",
-   "hint": "Drugie pole, szkoła, koszary. Gdy masz 16 żołnierzy, prowadź na wschód wszystkich razem: Zdzicha, bohatera i wojsko.",
+   "hint": "Drugie pole, szkoła, koszary. Gdy masz 16 żołnierzy, dołączy Zdzichu. Wtedy ruszaj z bohaterem i wojskiem na wschód.",
    "climate": {
     "falls": "none",
     "force": 1,
     "fog": 2
-   }
+   },
+   "hunters": []
   },
   {
    "id": "klosow",
