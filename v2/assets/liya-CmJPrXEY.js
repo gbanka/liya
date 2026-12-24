@@ -8383,6 +8383,24 @@ var e=`{
      ]
     },
     {
+     "id": "lodzie",
+     "when": {
+      "kind": "time",
+      "minutes": 8
+     },
+     "effects": [
+      {
+       "kind": "say",
+       "who": "warcislaw",
+       "text": "Na plaży za kościołem stoją dwie nasze łodzie. Nordowie ich nie spalili, bo cuchną rybą. Kto woli wiosła od bruku, dopłynie nimi pod sam zamek."
+      },
+      {
+       "kind": "reveal",
+       "place": "smok"
+      }
+     ]
+    },
+    {
      "id": "mieszczanie",
      "when": {
       "kind": "time",
@@ -8506,11 +8524,65 @@ var e=`{
        "text": "Wychodzą zza murów! Niech wieś zarygluje drzwi, a my do zamku!"
       }
      ]
+    },
+    {
+     "id": "desant",
+     "when": {
+      "kind": "goal",
+      "goal": "ratusz"
+     },
+     "delay": 420,
+     "effects": [
+      {
+       "kind": "landing",
+       "size": 8,
+       "folk": "north"
+      },
+      {
+       "kind": "say",
+       "who": "wachmistrz",
+       "text": "Długie łodzie pod brzegiem! Ośmiu, nie więcej. Kto jest bliżej morza, niech ich przywita, a reszta dalej na zamek."
+      }
+     ]
     }
    ],
    "intro": "pod-stolica",
    "outro": "liya-wolna",
-   "hint": "Czterdziestu ludzi trzeba nakarmić. Zadbaj o trzecie i czwarte pole, zanim zamówisz całą armię."
+   "hint": "Czterdziestu ludzi trzeba nakarmić. Zadbaj o trzecie i czwarte pole, zanim zamówisz całą armię.",
+   "boats": [
+    {
+     "side": "ours",
+     "x": 91,
+     "y": 54
+    },
+    {
+     "side": "ours",
+     "x": 91,
+     "y": 59
+    },
+    {
+     "side": "foe",
+     "x": 96,
+     "y": 10,
+     "to": {
+      "x": 99,
+      "y": 26
+     },
+     "crew": 8,
+     "folk": "north"
+    },
+    {
+     "side": "foe",
+     "x": 98,
+     "y": 84,
+     "to": {
+      "x": 108,
+      "y": 66
+     },
+     "crew": 7,
+     "folk": "north"
+    }
+   ]
   },
   {
    "id": "miasto-pod-sniegiem",
