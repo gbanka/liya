@@ -3412,6 +3412,13 @@ var e=`{
      "x": 28,
      "y": 59,
      "r": 4
+    },
+    {
+     "id": "wysoka-trawa",
+     "name": "Wysoka trawa",
+     "x": 104,
+     "y": 53,
+     "r": 4
     }
    ],
    "passName": "Stary przesmyk"
@@ -7797,12 +7804,33 @@ var e=`{
      ]
     },
     {
+     "id": "podstep",
+     "when": {
+      "kind": "goal",
+      "goal": "fort"
+     },
+     "delay": 100,
+     "effects": [
+      {
+       "kind": "lure",
+       "size": 10,
+       "folk": "east",
+       "place": "wysoka-trawa"
+      },
+      {
+       "kind": "say",
+       "who": "wachmistrz",
+       "text": "Uważajcie na trawę pod fortem. Kozak lubi udawać, że ucieka, a jego koledzy leżą w niej i czekają. Kto rozkaże obozowi ścigać, ten ich znajdzie. Raczej za późno."
+      }
+     ]
+    },
+    {
      "id": "drugi",
      "when": {
       "kind": "goal",
       "goal": "fort"
      },
-     "delay": 240,
+     "delay": 330,
      "effects": [
       {
        "kind": "raid",
