@@ -1352,6 +1352,7 @@ var e=`{
     {
      "id": "cottage0-7",
      "kind": "cottage0",
+     "people": 0,
      "x": 50,
      "y": 56
     },
@@ -1364,6 +1365,7 @@ var e=`{
     {
      "id": "cottage1-9",
      "kind": "cottage1",
+     "people": 0,
      "x": 61,
      "y": 66
     },
@@ -1376,6 +1378,7 @@ var e=`{
     {
      "id": "cottage0-11",
      "kind": "cottage0",
+     "people": 0,
      "x": 49,
      "y": 72
     },
@@ -1388,6 +1391,7 @@ var e=`{
     {
      "id": "cottage1-13",
      "kind": "cottage1",
+     "people": 0,
      "x": 68,
      "y": 73
     },
@@ -1400,6 +1404,7 @@ var e=`{
     {
      "id": "cottage0-15",
      "kind": "cottage0",
+     "people": 0,
      "x": 68,
      "y": 39
     },
@@ -1412,6 +1417,7 @@ var e=`{
     {
      "id": "cottage1-17",
      "kind": "cottage1",
+     "people": 0,
      "x": 68,
      "y": 30
     },
@@ -1596,6 +1602,7 @@ var e=`{
     {
      "id": "mury-cottage1-1",
      "kind": "cottage1",
+     "people": 0,
      "x": 65,
      "y": 13
     },
@@ -1620,18 +1627,21 @@ var e=`{
     {
      "id": "mury-cottage0-1",
      "kind": "cottage0",
+     "people": 0,
      "x": 48,
      "y": 16
     },
     {
      "id": "nowa-cottage1-1",
      "kind": "cottage1",
+     "people": 0,
      "x": 80,
      "y": 30
     },
     {
      "id": "nowa-cottage0-2",
      "kind": "cottage0",
+     "people": 0,
      "x": 75,
      "y": 76
     },
@@ -5077,18 +5087,21 @@ var e=`{
     {
      "id": "cottage0-5",
      "kind": "cottage0",
+     "people": 0,
      "x": 142,
      "y": 53
     },
     {
      "id": "cottage1-6",
      "kind": "cottage1",
+     "people": 0,
      "x": 136,
      "y": 42
     },
     {
      "id": "cottage0-7",
      "kind": "cottage0",
+     "people": 0,
      "x": 143,
      "y": 39
     },
