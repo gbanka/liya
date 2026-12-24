@@ -2826,6 +2826,13 @@ var e=`{
      "x": 121,
      "y": 48,
      "r": 4
+    },
+    {
+     "id": "alchemik",
+     "name": "Chatka alchemika",
+     "x": 32,
+     "y": 59,
+     "r": 4
     }
    ],
    "passName": "Miodowiec"
@@ -3398,6 +3405,13 @@ var e=`{
      "x": 104,
      "y": 33,
      "r": 7
+    },
+    {
+     "id": "alchemik",
+     "name": "Chatka alchemika",
+     "x": 28,
+     "y": 59,
+     "r": 4
     }
    ],
    "passName": "Stary przesmyk"
@@ -4095,6 +4109,13 @@ var e=`{
      "x": 95,
      "y": 40,
      "r": 5
+    },
+    {
+     "id": "alchemik",
+     "name": "Chatka alchemika",
+     "x": 34,
+     "y": 30,
+     "r": 4
     }
    ],
    "passName": "Rozstaje"
@@ -4904,6 +4925,13 @@ var e=`{
      "x": 110,
      "y": 64,
      "r": 5
+    },
+    {
+     "id": "alchemik",
+     "name": "Chatka alchemika",
+     "x": 49,
+     "y": 36,
+     "r": 4
     }
    ],
    "passName": "Rozstaje"
@@ -6241,6 +6269,13 @@ var e=`{
      "x": 104,
      "y": 33,
      "r": 7
+    },
+    {
+     "id": "alchemik",
+     "name": "Chatka alchemika",
+     "x": 28,
+     "y": 59,
+     "r": 4
     }
    ],
    "passName": "Stary przesmyk"
@@ -7092,6 +7127,7 @@ var e=`{
     },
     "tierLimit": 4
    },
+   "alchemist": "alchemik",
    "raids": {
     "first": 18,
     "every": 12,
@@ -7162,6 +7198,20 @@ var e=`{
        "kind": "say",
        "who": "bogna",
        "text": "Trzecia wieś w tym roku. Nabieram wprawy, a wolałabym nie musieć."
+      }
+     ]
+    },
+    {
+     "id": "alchemik",
+     "when": {
+      "kind": "time",
+      "minutes": 5.5
+     },
+     "effects": [
+      {
+       "kind": "say",
+       "who": "bartnik",
+       "text": "Za wsią, pod lasem, mieszka alchemik. Maść na rany sprzeda za monety albo za przysługę. Poślijcie do niego wojsko, bo tylko z wojskiem lubi rozmawiać. Miodu mu nie dawajcie, on z niego strzela."
       }
      ]
     },
@@ -7581,6 +7631,7 @@ var e=`{
     },
     "tierLimit": 4
    },
+   "alchemist": "alchemik",
    "climate": {
     "falls": "rain",
     "force": 1,
@@ -7655,6 +7706,20 @@ var e=`{
        "kind": "say",
        "who": "bogna",
        "text": "Czwarta wieś. Studnię kopię już z zamkniętymi oczami, co niestety widać po studni."
+      }
+     ]
+    },
+    {
+     "id": "alchemik",
+     "when": {
+      "kind": "time",
+      "minutes": 5.5
+     },
+     "effects": [
+      {
+       "kind": "say",
+       "who": "wachmistrz",
+       "text": "Alchemik ma chatkę pod lasem, na południe od wsi. Zanim ruszymy na fort, weźmy od niego po flaszce. Na odwagę, nie na pragnienie."
       }
      ]
     },
@@ -8012,6 +8077,7 @@ var e=`{
     },
     "tierLimit": 4
    },
+   "alchemist": "alchemik",
    "climate": {
     "falls": "mixed",
     "force": 1,
@@ -8692,6 +8758,7 @@ var e=`{
     },
     "tierLimit": 4
    },
+   "alchemist": "alchemik",
    "climate": {
     "falls": "snow",
     "force": 2,
@@ -8753,6 +8820,20 @@ var e=`{
        "kind": "say",
        "who": "bogna",
        "text": "Trzy obozy i w każdym mówią, że to oni są u siebie. Gotuję dla wszystkich. Tylko pamiętajcie: do dużego ognia przyjdą też ci, których nikt nie zapraszał."
+      }
+     ]
+    },
+    {
+     "id": "alchemik",
+     "when": {
+      "kind": "time",
+      "minutes": 5.5
+     },
+     "effects": [
+      {
+       "kind": "say",
+       "who": "bogna",
+       "text": "Na wschód od wsi z komina leci zielony dym. To alchemik. Ma coś na mróz i nie pyta, kto w którym obozie śpi."
       }
      ]
     },
@@ -9186,6 +9267,7 @@ var e=`{
     },
     "tierLimit": 4
    },
+   "alchemist": "alchemik",
    "climate": {
     "falls": "snow",
     "force": 1,
@@ -9246,6 +9328,20 @@ var e=`{
        "kind": "say",
        "who": "bogna",
        "text": "To ostatnia wieś, którą stawiam po tej stronie lasu. Studnię i tak wykopię porządnie. Może ktoś kiedyś wróci."
+      }
+     ]
+    },
+    {
+     "id": "alchemik",
+     "when": {
+      "kind": "time",
+      "minutes": 5.5
+     },
+     "effects": [
+      {
+       "kind": "say",
+       "who": "bogna",
+       "text": "Alchemik pakuje słoiki, ale jeszcze handluje. Weźcie od niego rozgrzewkę i maść, zanim pójdziecie do fortu. Potem już nie będzie do kogo wracać."
       }
      ]
     },
