@@ -378,10 +378,10 @@ var e=`{
      "id": "grod",
      "style": "stockade",
      "box": [
-      84,
-      20,
-      97,
-      32
+      81,
+      13,
+      102,
+      34
      ],
      "gate": {
       "side": "u",
@@ -393,8 +393,8 @@ var e=`{
     {
      "id": "spichlerz",
      "kind": "fort-hall",
-     "x": 87,
-     "y": 23,
+     "x": 88,
+     "y": 17,
      "name": "Spichlerz rabusiów",
      "guards": 8,
      "loot": {
@@ -405,8 +405,8 @@ var e=`{
     {
      "id": "zajazd",
      "kind": "inn",
-     "x": 77,
-     "y": 50,
+     "x": 76,
+     "y": 49,
      "name": "Zajazd „Pod Suchym Dzbanem”"
     },
     {
@@ -418,12 +418,48 @@ var e=`{
     {
      "id": "wrak",
      "kind": "wagon-wreck",
-     "x": 66,
-     "y": 20,
+     "x": 65,
+     "y": 19,
      "loot": {
       "gold": 8
      },
      "name": "Rozbity wóz z solą"
+    },
+    {
+     "id": "grod-cottage0-1",
+     "kind": "cottage0",
+     "x": 97,
+     "y": 24
+    },
+    {
+     "id": "grod-cottage1-1",
+     "kind": "cottage1",
+     "x": 83,
+     "y": 22
+    },
+    {
+     "id": "grod-sweep-well-1",
+     "kind": "sweep-well",
+     "x": 85,
+     "y": 18
+    },
+    {
+     "id": "grod-cargo-1",
+     "kind": "cargo",
+     "x": 98,
+     "y": 17
+    },
+    {
+     "id": "grod-cargo-2",
+     "kind": "cargo",
+     "x": 99,
+     "y": 18
+    },
+    {
+     "id": "grod-beacon-1",
+     "kind": "beacon",
+     "x": 84,
+     "y": 29
     }
    ],
    "places": [
@@ -591,8 +627,8 @@ var e=`{
     {
      "id": "dwor",
      "kind": "manor",
-     "x": 106,
-     "y": 50,
+     "x": 104,
+     "y": 53,
      "name": "Dwór pana Wątłusza",
      "guards": 14,
      "loot": {
@@ -603,21 +639,21 @@ var e=`{
     {
      "id": "chata",
      "kind": "witch-hut",
-     "x": 99,
-     "y": 26,
+     "x": 98,
+     "y": 20,
      "name": "Chata Jagny"
     },
     {
      "id": "cerkiew",
      "kind": "orthodox",
-     "x": 84,
-     "y": 50
+     "x": 83,
+     "y": 49
     },
     {
      "id": "kosci",
      "kind": "dragon-bones",
-     "x": 92,
-     "y": 36,
+     "x": 90,
+     "y": 35,
      "loot": {
       "gold": 12
      }

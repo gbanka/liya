@@ -3,7 +3,7 @@ var e=`{
  "id": "liya",
  "title": "Liya",
  "about": "Stolica płonie, smoki nie żyją, a Ty masz psa, mały oddział i jedną drogę na południe.",
- "notes": "Historia Grzegorza z 2026-12-23. Kolejne misje są opisane w dokumencie „Liya: historia i kampania”. Nazwy i opisy miejsc są robocze.",
+ "notes": "Historia Grzegorza z 2026-12-23. Układ kampanii opisuje dokument „Liya: historia i kampania”. Nazwy miejsc i postaci są robocze.",
  "people": [
   {
    "id": "wachmistrz",
@@ -753,7 +753,7 @@ var e=`{
     "y": 61,
     "size": 0.8,
     "text": "Przełęcz Trzech Zięciów",
-    "about": "Poszli sprawdzić, co tam mruczy. Mruczy dalej."
+    "about": "Poszli sprawdzić, co tam mruczy. Mruczy do dziś."
    },
    {
     "kind": "monster",
@@ -812,7 +812,7 @@ var e=`{
     "x": 70,
     "y": 99,
     "text": "Chata wiedźmy",
-    "about": "Adres zmienia co noc, bo chata chodzi."
+    "about": "Co noc stoi gdzie indziej, bo chodzi."
    },
    {
     "kind": "camp",
@@ -874,7 +874,7 @@ var e=`{
     "text": "Straszny Las",
     "size": 1.05,
     "turn": -80,
-    "about": "Wejść może każdy. Las nikomu nie zabrania."
+    "about": "Wejść może każdy. Z wychodzeniem bywa różnie."
    },
    {
     "kind": "label",
@@ -890,7 +890,7 @@ var e=`{
     "y": 108,
     "text": "Pustynia",
     "size": 1,
-    "about": "Ciepło. Aż za bardzo."
+    "about": "Ciepło jest. Wody nie ma."
    },
    {
     "kind": "compass",
@@ -1292,14 +1292,14 @@ var e=`{
      "id": "mury",
      "style": "castle",
      "box": [
-      58,
-      8,
+      45,
+      4,
       70,
-      24
+      25
      ],
      "gate": {
       "side": "u",
-      "at": 64
+      "at": 63
      }
     }
    ],
@@ -1307,8 +1307,8 @@ var e=`{
     {
      "id": "ratusz",
      "kind": "town-hall",
-     "x": 59,
-     "y": 38,
+     "x": 57,
+     "y": 31,
      "name": "Ratusz",
      "guards": 4,
      "folk": "north"
@@ -1316,8 +1316,8 @@ var e=`{
     {
      "id": "targ",
      "kind": "market",
-     "x": 61,
-     "y": 50,
+     "x": 59,
+     "y": 51,
      "name": "Targ",
      "loot": {
       "bread": 20,
@@ -1327,379 +1327,319 @@ var e=`{
     {
      "id": "church-brick-3",
      "kind": "church-brick",
-     "x": 66,
-     "y": 53,
+     "x": 67,
+     "y": 52,
      "name": "Kościół Portowy"
     },
     {
      "id": "bell-tower-4",
      "kind": "bell-tower",
-     "x": 52,
-     "y": 38
+     "x": 50,
+     "y": 33
     },
     {
      "id": "burnt-house-5",
      "kind": "burnt-house",
-     "x": 52,
-     "y": 50
+     "x": 50,
+     "y": 49
     },
     {
      "id": "burnt-house-6",
      "kind": "burnt-house",
      "x": 60,
-     "y": 56
+     "y": 59
     },
     {
      "id": "cottage0-7",
      "kind": "cottage0",
-     "x": 52,
+     "x": 50,
      "y": 56
     },
     {
      "id": "burnt-house-8",
      "kind": "burnt-house",
-     "x": 52,
-     "y": 62
+     "x": 50,
+     "y": 63
     },
     {
      "id": "cottage1-9",
      "kind": "cottage1",
-     "x": 60,
-     "y": 62
+     "x": 61,
+     "y": 66
     },
     {
      "id": "burnt-house-10",
      "kind": "burnt-house",
-     "x": 60,
-     "y": 68
+     "x": 61,
+     "y": 73
     },
     {
      "id": "cottage0-11",
      "kind": "cottage0",
-     "x": 52,
-     "y": 69
+     "x": 49,
+     "y": 72
     },
     {
      "id": "burnt-house-12",
      "kind": "burnt-house",
-     "x": 52,
-     "y": 76
+     "x": 67,
+     "y": 80
     },
     {
      "id": "cottage1-13",
      "kind": "cottage1",
-     "x": 61,
-     "y": 76
+     "x": 68,
+     "y": 73
     },
     {
      "id": "burnt-house-14",
      "kind": "burnt-house",
-     "x": 68,
-     "y": 62
+     "x": 70,
+     "y": 64
     },
     {
      "id": "cottage0-15",
      "kind": "cottage0",
      "x": 68,
-     "y": 42
+     "y": 39
     },
     {
      "id": "burnt-house-16",
      "kind": "burnt-house",
-     "x": 75,
-     "y": 28
+     "x": 79,
+     "y": 21
     },
     {
      "id": "cottage1-17",
      "kind": "cottage1",
-     "x": 66,
-     "y": 28
+     "x": 68,
+     "y": 30
     },
     {
      "id": "sweep-well-18",
      "kind": "sweep-well",
-     "x": 54,
-     "y": 46
+     "x": 52,
+     "y": 45
     },
     {
      "id": "pillory-19",
      "kind": "pillory",
-     "x": 64,
-     "y": 42
+     "x": 65,
+     "y": 40
     },
     {
      "id": "zamek",
      "kind": "castle-keep",
-     "x": 62,
-     "y": 12,
+     "x": 54,
+     "y": 7,
      "name": "Zamek Królewski",
      "guards": 14,
      "folk": "north"
     },
     {
-     "id": "castle-wall-u-21",
-     "kind": "castle-wall-u",
-     "x": 48,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-22",
-     "kind": "castle-wall-u",
-     "x": 49,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-23",
-     "kind": "castle-wall-u",
-     "x": 50,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-24",
-     "kind": "castle-wall-u",
-     "x": 51,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-25",
-     "kind": "castle-wall-u",
-     "x": 52,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-26",
-     "kind": "castle-wall-u",
-     "x": 55,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-27",
-     "kind": "castle-wall-u",
-     "x": 59,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-28",
-     "kind": "castle-wall-u",
-     "x": 62,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-29",
-     "kind": "castle-wall-u",
-     "x": 63,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-30",
-     "kind": "castle-wall-u",
-     "x": 64,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-31",
-     "kind": "castle-wall-u",
-     "x": 65,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-32",
-     "kind": "castle-wall-u",
-     "x": 66,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-33",
-     "kind": "castle-wall-u",
-     "x": 67,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-34",
-     "kind": "castle-wall-u",
-     "x": 68,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-35",
-     "kind": "castle-wall-u",
-     "x": 69,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-36",
-     "kind": "castle-wall-u",
-     "x": 70,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-37",
-     "kind": "castle-wall-u",
-     "x": 71,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-38",
-     "kind": "castle-wall-u",
-     "x": 72,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-39",
-     "kind": "castle-wall-u",
-     "x": 73,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-40",
-     "kind": "castle-wall-u",
-     "x": 74,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-41",
-     "kind": "castle-wall-u",
-     "x": 75,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-42",
-     "kind": "castle-wall-u",
-     "x": 76,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-43",
-     "kind": "castle-wall-u",
-     "x": 77,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-44",
-     "kind": "castle-wall-u",
-     "x": 78,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-45",
-     "kind": "castle-wall-u",
-     "x": 79,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-46",
-     "kind": "castle-wall-u",
-     "x": 80,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-47",
-     "kind": "castle-wall-u",
-     "x": 81,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-48",
-     "kind": "castle-wall-u",
-     "x": 82,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-49",
-     "kind": "castle-wall-u",
-     "x": 83,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-50",
-     "kind": "castle-wall-u",
-     "x": 84,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-51",
-     "kind": "castle-wall-u",
-     "x": 85,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-52",
-     "kind": "castle-wall-u",
-     "x": 86,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-53",
-     "kind": "castle-wall-u",
-     "x": 87,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-54",
-     "kind": "castle-wall-u",
-     "x": 88,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-55",
-     "kind": "castle-wall-u",
-     "x": 89,
-     "y": 86
-    },
-    {
-     "id": "castle-round-56",
-     "kind": "castle-round",
-     "x": 53,
-     "y": 86
-    },
-    {
-     "id": "castle-round-57",
-     "kind": "castle-round",
-     "x": 60,
-     "y": 86
-    },
-    {
      "id": "smok",
      "kind": "dragon-bones",
-     "x": 80,
-     "y": 59,
+     "x": 81,
+     "y": 66,
      "name": "Smok Bursztyn"
     },
     {
      "id": "longship-59",
      "kind": "longship",
-     "x": 97,
-     "y": 30
+     "x": 95,
+     "y": 29
     },
     {
      "id": "longship-60",
      "kind": "longship",
-     "x": 90,
-     "y": 46
+     "x": 88,
+     "y": 44
     },
     {
      "id": "longship-61",
      "kind": "longship",
-     "x": 98,
-     "y": 62
+     "x": 96,
+     "y": 60
     },
     {
      "id": "crane-62",
      "kind": "crane",
-     "x": 78,
-     "y": 40
+     "x": 82,
+     "y": 37
     },
     {
      "id": "cargo-63",
      "kind": "cargo",
-     "x": 76,
-     "y": 43
+     "x": 79,
+     "y": 40
     },
     {
      "id": "nets-64",
      "kind": "nets",
-     "x": 80,
+     "x": 85,
      "y": 54
+    },
+    {
+     "id": "mur-1",
+     "kind": "castle-wall-u",
+     "x": 46,
+     "y": 86
+    },
+    {
+     "id": "mur-2",
+     "kind": "castle-wall-u",
+     "x": 48,
+     "y": 86
+    },
+    {
+     "id": "mur-3",
+     "kind": "castle-round",
+     "x": 50,
+     "y": 85
+    },
+    {
+     "id": "mur-4",
+     "kind": "castle-round",
+     "x": 60,
+     "y": 85
+    },
+    {
+     "id": "mur-5",
+     "kind": "castle-wall-u",
+     "x": 64,
+     "y": 86
+    },
+    {
+     "id": "mur-6",
+     "kind": "castle-wall-u",
+     "x": 66,
+     "y": 86
+    },
+    {
+     "id": "mur-7",
+     "kind": "castle-wall-u",
+     "x": 68,
+     "y": 86
+    },
+    {
+     "id": "mur-8",
+     "kind": "castle-wall-u",
+     "x": 70,
+     "y": 86
+    },
+    {
+     "id": "mur-9",
+     "kind": "castle-wall-u",
+     "x": 72,
+     "y": 86
+    },
+    {
+     "id": "mur-10",
+     "kind": "castle-wall-u",
+     "x": 74,
+     "y": 86
+    },
+    {
+     "id": "mur-11",
+     "kind": "castle-wall-u",
+     "x": 76,
+     "y": 86
+    },
+    {
+     "id": "mur-12",
+     "kind": "castle-wall-u",
+     "x": 78,
+     "y": 86
+    },
+    {
+     "id": "mur-13",
+     "kind": "castle-wall-u",
+     "x": 80,
+     "y": 86
+    },
+    {
+     "id": "mur-14",
+     "kind": "castle-wall-u",
+     "x": 82,
+     "y": 86
+    },
+    {
+     "id": "mur-15",
+     "kind": "castle-wall-u",
+     "x": 84,
+     "y": 86
+    },
+    {
+     "id": "mur-16",
+     "kind": "castle-wall-u",
+     "x": 86,
+     "y": 86
+    },
+    {
+     "id": "mur-17",
+     "kind": "castle-wall-u",
+     "x": 88,
+     "y": 86
+    },
+    {
+     "id": "mur-18",
+     "kind": "castle-wall-u",
+     "x": 90,
+     "y": 86
+    },
+    {
+     "id": "mury-stone-chapel-1",
+     "kind": "stone-chapel",
+     "x": 48,
+     "y": 8
+    },
+    {
+     "id": "mury-cottage1-1",
+     "kind": "cottage1",
+     "x": 65,
+     "y": 13
+    },
+    {
+     "id": "mury-sweep-well-1",
+     "kind": "sweep-well",
+     "x": 66,
+     "y": 20
+    },
+    {
+     "id": "mury-cargo-1",
+     "kind": "cargo",
+     "x": 65,
+     "y": 9
+    },
+    {
+     "id": "mury-cargo-2",
+     "kind": "cargo",
+     "x": 66,
+     "y": 10
+    },
+    {
+     "id": "mury-cottage0-1",
+     "kind": "cottage0",
+     "x": 48,
+     "y": 16
+    },
+    {
+     "id": "nowa-cottage1-1",
+     "kind": "cottage1",
+     "x": 80,
+     "y": 30
+    },
+    {
+     "id": "nowa-cottage0-2",
+     "kind": "cottage0",
+     "x": 75,
+     "y": 76
+    },
+    {
+     "id": "nowa-burnt-house-3",
+     "kind": "burnt-house",
+     "x": 83,
+     "y": 80
     }
    ],
    "places": [
@@ -1875,8 +1815,8 @@ var e=`{
     {
      "id": "inn-65",
      "kind": "inn",
-     "x": 69,
-     "y": 42,
+     "x": 68,
+     "y": 41,
      "name": "Zajazd „Pod Trzema Zięciami”"
     },
     {
@@ -1888,33 +1828,33 @@ var e=`{
     {
      "id": "church-wood-67",
      "kind": "church-wood",
-     "x": 52,
-     "y": 58,
+     "x": 50,
+     "y": 57,
      "name": "Kościółek w Przylesiu"
     },
     {
      "id": "watermill-68",
      "kind": "watermill",
-     "x": 47,
-     "y": 62
+     "x": 41,
+     "y": 59
     },
     {
      "id": "cottage0-69",
      "kind": "cottage0",
-     "x": 50,
-     "y": 36
+     "x": 49,
+     "y": 35
     },
     {
      "id": "burnt-house-70",
      "kind": "burnt-house",
-     "x": 84,
-     "y": 43
+     "x": 83,
+     "y": 42
     },
     {
      "id": "wagon-wreck-71",
      "kind": "wagon-wreck",
-     "x": 80,
-     "y": 51,
+     "x": 79,
+     "y": 50,
      "loot": {
       "bread": 12,
       "coin": 4
@@ -2094,7 +2034,7 @@ var e=`{
      "id": "skull-totem-1",
      "kind": "skull-totem",
      "x": 88,
-     "y": 46
+     "y": 47
     },
     {
      "id": "skull-totem-2",
@@ -2105,8 +2045,8 @@ var e=`{
     {
      "id": "woz",
      "kind": "wagon-wreck",
-     "x": 91,
-     "y": 45,
+     "x": 88,
+     "y": 44,
      "name": "Wóz trzech zięciów",
      "loot": {
       "bread": 10,
@@ -2116,8 +2056,8 @@ var e=`{
     {
      "id": "cottage0-4",
      "kind": "cottage0",
-     "x": 98,
-     "y": 58,
+     "x": 97,
+     "y": 62,
      "name": "Chałupa zięciów"
     },
     {
@@ -2129,8 +2069,8 @@ var e=`{
     {
      "id": "inn-6",
      "kind": "inn",
-     "x": 69,
-     "y": 40,
+     "x": 66,
+     "y": 42,
      "name": "Zajazd „Ostatni Kubek”"
     },
     {
@@ -2319,9 +2259,9 @@ var e=`{
      "id": "oboz",
      "style": "stockade",
      "box": [
-      103,
-      22,
-      117,
+      99,
+      13,
+      120,
       34
      ],
      "gate": {
@@ -2334,107 +2274,107 @@ var e=`{
     {
      "id": "ratusz",
      "kind": "town-hall",
-     "x": 66,
-     "y": 36,
+     "x": 63,
+     "y": 29,
      "name": "Ratusz w Kłosowie"
     },
     {
      "id": "market-2",
      "kind": "market",
-     "x": 72,
-     "y": 44,
+     "x": 78,
+     "y": 43,
      "name": "Targ zbożowy"
     },
     {
      "id": "church-brick-3",
      "kind": "church-brick",
-     "x": 62,
+     "x": 58,
      "y": 46,
      "name": "Kościół Świętego Kłosa"
     },
     {
      "id": "cottage0-4",
      "kind": "cottage0",
-     "x": 72,
-     "y": 36
+     "x": 73,
+     "y": 32
     },
     {
      "id": "cottage1-5",
      "kind": "cottage1",
-     "x": 62,
-     "y": 53
+     "x": 59,
+     "y": 57
     },
     {
      "id": "cottage0-6",
      "kind": "cottage0",
-     "x": 68,
-     "y": 53
+     "x": 67,
+     "y": 57
     },
     {
      "id": "cottage1-7",
      "kind": "cottage1",
-     "x": 74,
-     "y": 53
+     "x": 75,
+     "y": 55
     },
     {
      "id": "cottage0-8",
      "kind": "cottage0",
-     "x": 80,
-     "y": 52
+     "x": 83,
+     "y": 54
     },
     {
      "id": "cottage1-9",
      "kind": "cottage1",
-     "x": 79,
-     "y": 36
+     "x": 84,
+     "y": 30
     },
     {
      "id": "watermill-10",
      "kind": "watermill",
-     "x": 42,
-     "y": 50
+     "x": 39,
+     "y": 56
     },
     {
      "id": "watermill-11",
      "kind": "watermill",
-     "x": 43,
-     "y": 33
+     "x": 41,
+     "y": 28
     },
     {
      "id": "ruined-mill-12",
      "kind": "ruined-mill",
-     "x": 86,
-     "y": 40
+     "x": 90,
+     "y": 37
     },
     {
      "id": "burnt-house-13",
      "kind": "burnt-house",
-     "x": 94,
-     "y": 40
+     "x": 102,
+     "y": 39
     },
     {
      "id": "burnt-house-14",
      "kind": "burnt-house",
-     "x": 98,
-     "y": 52
+     "x": 107,
+     "y": 54
     },
     {
      "id": "sweep-well-15",
      "kind": "sweep-well",
-     "x": 70,
-     "y": 42
+     "x": 74,
+     "y": 39
     },
     {
      "id": "bell-tower-16",
      "kind": "bell-tower",
-     "x": 78,
-     "y": 44
+     "x": 86,
+     "y": 45
     },
     {
      "id": "oboz-nordow",
      "kind": "fort-hall",
-     "x": 108,
-     "y": 25,
+     "x": 106,
+     "y": 17,
      "name": "Obóz Nordów",
      "guards": 18,
      "folk": "north",
@@ -2446,26 +2386,68 @@ var e=`{
     {
      "id": "cargo-18",
      "kind": "cargo",
-     "x": 105,
-     "y": 24
+     "x": 116,
+     "y": 17
     },
     {
      "id": "cargo-19",
      "kind": "cargo",
-     "x": 114,
-     "y": 24
+     "x": 117,
+     "y": 18
     },
     {
      "id": "beacon-20",
      "kind": "beacon",
-     "x": 105,
-     "y": 31
+     "x": 102,
+     "y": 29
     },
     {
      "id": "runestone-21",
      "kind": "runestone",
-     "x": 113,
-     "y": 38
+     "x": 115,
+     "y": 39
+    },
+    {
+     "id": "oboz-cottage0-1",
+     "kind": "cottage0",
+     "x": 115,
+     "y": 24
+    },
+    {
+     "id": "oboz-cottage1-1",
+     "kind": "cottage1",
+     "x": 101,
+     "y": 22
+    },
+    {
+     "id": "oboz-sweep-well-1",
+     "kind": "sweep-well",
+     "x": 103,
+     "y": 18
+    },
+    {
+     "id": "oboz-cargo-1",
+     "kind": "cargo",
+     "x": 116,
+     "y": 20
+    },
+    {
+     "id": "nowa-cottage0-1",
+     "kind": "cottage0",
+     "x": 62,
+     "y": 65
+    },
+    {
+     "id": "nowa-cottage1-2",
+     "kind": "cottage1",
+     "x": 72,
+     "y": 65
+    },
+    {
+     "id": "nowa-cottage0-3",
+     "kind": "cottage0",
+     "x": 91,
+     "y": 60
     }
    ],
    "places": [
@@ -2634,9 +2616,9 @@ var e=`{
      "id": "straznica",
      "style": "stockade",
      "box": [
-      107,
-      33,
-      118,
+      101,
+      23,
+      122,
       44
      ],
      "gate": {
@@ -2649,15 +2631,15 @@ var e=`{
     {
      "id": "ratusz",
      "kind": "town-hall",
-     "x": 67,
-     "y": 31,
+     "x": 64,
+     "y": 25,
      "name": "Ratusz w Miodowcu"
     },
     {
      "id": "market-2",
      "kind": "market",
-     "x": 74,
-     "y": 39,
+     "x": 78,
+     "y": 32,
      "name": "Targ miodowy",
      "loot": {
       "bread": 16,
@@ -2667,87 +2649,87 @@ var e=`{
     {
      "id": "monastery-3",
      "kind": "monastery",
-     "x": 63,
-     "y": 40,
+     "x": 59,
+     "y": 39,
      "name": "Klasztor Bartników"
     },
     {
      "id": "cottage0-4",
      "kind": "cottage0",
-     "x": 73,
-     "y": 31
+     "x": 74,
+     "y": 25
     },
     {
      "id": "cottage1-5",
      "kind": "cottage1",
-     "x": 62,
-     "y": 51
+     "x": 59,
+     "y": 54
     },
     {
      "id": "burnt-house-6",
      "kind": "burnt-house",
-     "x": 68,
-     "y": 51
+     "x": 66,
+     "y": 54
     },
     {
      "id": "cottage0-7",
      "kind": "cottage0",
      "x": 74,
-     "y": 51
+     "y": 54
     },
     {
      "id": "burnt-house-8",
      "kind": "burnt-house",
-     "x": 79,
-     "y": 30
+     "x": 81,
+     "y": 25
     },
     {
      "id": "cottage1-9",
      "kind": "cottage1",
-     "x": 84,
-     "y": 52
+     "x": 88,
+     "y": 56
     },
     {
      "id": "burnt-house-10",
      "kind": "burnt-house",
-     "x": 91,
+     "x": 93,
      "y": 42
     },
     {
      "id": "burnt-house-11",
      "kind": "burnt-house",
-     "x": 96,
-     "y": 52
+     "x": 104,
+     "y": 56
     },
     {
      "id": "cottage1-12",
      "kind": "cottage1",
-     "x": 101,
-     "y": 43
+     "x": 111,
+     "y": 50
     },
     {
      "id": "sweep-well-13",
      "kind": "sweep-well",
-     "x": 71,
-     "y": 37
+     "x": 67,
+     "y": 35
     },
     {
      "id": "bell-tower-14",
      "kind": "bell-tower",
-     "x": 81,
-     "y": 38
+     "x": 84,
+     "y": 40
     },
     {
      "id": "pillar-shrine-15",
      "kind": "pillar-shrine",
-     "x": 101,
-     "y": 46
+     "x": 108,
+     "y": 49
     },
     {
      "id": "wagon-wreck-16",
      "kind": "wagon-wreck",
-     "x": 99,
-     "y": 50,
+     "x": 107,
+     "y": 52,
      "loot": {
       "coin": 8
      }
@@ -2755,8 +2737,8 @@ var e=`{
     {
      "id": "straznica-nordow",
      "kind": "fort-hall",
-     "x": 111,
-     "y": 36,
+     "x": 108,
+     "y": 27,
      "name": "Strażnica Nordów na trakcie",
      "guards": 12,
      "folk": "north",
@@ -2768,14 +2750,56 @@ var e=`{
     {
      "id": "cargo-18",
      "kind": "cargo",
-     "x": 109,
-     "y": 35
+     "x": 118,
+     "y": 27
     },
     {
      "id": "beacon-19",
      "kind": "beacon",
-     "x": 116,
-     "y": 42
+     "x": 104,
+     "y": 39
+    },
+    {
+     "id": "straznica-cottage0-1",
+     "kind": "cottage0",
+     "x": 117,
+     "y": 34
+    },
+    {
+     "id": "straznica-cottage1-1",
+     "kind": "cottage1",
+     "x": 103,
+     "y": 32
+    },
+    {
+     "id": "straznica-sweep-well-1",
+     "kind": "sweep-well",
+     "x": 105,
+     "y": 28
+    },
+    {
+     "id": "straznica-cargo-1",
+     "kind": "cargo",
+     "x": 119,
+     "y": 28
+    },
+    {
+     "id": "straznica-cargo-2",
+     "kind": "cargo",
+     "x": 118,
+     "y": 30
+    },
+    {
+     "id": "nowa-cottage1-1",
+     "kind": "cottage1",
+     "x": 61,
+     "y": 63
+    },
+    {
+     "id": "nowa-cottage0-2",
+     "kind": "cottage0",
+     "x": 96,
+     "y": 60
     }
    ],
    "places": [
@@ -2944,8 +2968,8 @@ var e=`{
     {
      "id": "skull-totem-1",
      "kind": "skull-totem",
-     "x": 80,
-     "y": 46
+     "x": 78,
+     "y": 48
     },
     {
      "id": "skull-totem-2",
@@ -2962,7 +2986,7 @@ var e=`{
     {
      "id": "idol-4",
      "kind": "idol",
-     "x": 70,
+     "x": 66,
      "y": 52
     },
     {
@@ -2974,15 +2998,15 @@ var e=`{
     {
      "id": "cemetery-6",
      "kind": "cemetery",
-     "x": 83,
-     "y": 42,
+     "x": 80,
+     "y": 41,
      "name": "Cmentarz bez nazwy"
     },
     {
      "id": "crypt-7",
      "kind": "crypt",
      "x": 88,
-     "y": 41,
+     "y": 40,
      "loot": {
       "coin": 6
      }
@@ -2990,8 +3014,8 @@ var e=`{
     {
      "id": "wagon-wreck-8",
      "kind": "wagon-wreck",
-     "x": 96,
-     "y": 50,
+     "x": 95,
+     "y": 49,
      "name": "Wóz kupca, który znał skrót",
      "loot": {
       "wine": 8,
@@ -3001,8 +3025,8 @@ var e=`{
     {
      "id": "ruined-mill-9",
      "kind": "ruined-mill",
-     "x": 62,
-     "y": 30
+     "x": 61,
+     "y": 29
     },
     {
      "id": "fallen-log-10",
@@ -3025,7 +3049,7 @@ var e=`{
     {
      "id": "barrow-13",
      "kind": "barrow",
-     "x": 58,
+     "x": 57,
      "y": 62,
      "loot": {
       "weapon": 3,
@@ -3036,7 +3060,7 @@ var e=`{
      "id": "signpost-14",
      "kind": "signpost",
      "x": 78,
-     "y": 49
+     "y": 50
     }
    ],
    "places": [
@@ -3212,9 +3236,9 @@ var e=`{
      "id": "fort",
      "style": "stockade",
      "box": [
-      98,
-      30,
-      110,
+      93,
+      20,
+      114,
       41
      ],
      "gate": {
@@ -3227,8 +3251,8 @@ var e=`{
     {
      "id": "stary-fort",
      "kind": "fort-hall",
-     "x": 103,
-     "y": 33,
+     "x": 100,
+     "y": 24,
      "name": "Stary Fort",
      "guards": 18,
      "folk": "east",
@@ -3241,7 +3265,7 @@ var e=`{
     {
      "id": "steppe-tower-2",
      "kind": "steppe-tower",
-     "x": 116,
+     "x": 119,
      "y": 42
     },
     {
@@ -3259,58 +3283,88 @@ var e=`{
     {
      "id": "beacon-5",
      "kind": "beacon",
-     "x": 109,
-     "y": 39
+     "x": 96,
+     "y": 36
     },
     {
      "id": "cargo-6",
      "kind": "cargo",
-     "x": 100,
-     "y": 32
+     "x": 110,
+     "y": 24
     },
     {
      "id": "orthodox-7",
      "kind": "orthodox",
-     "x": 120,
-     "y": 34,
+     "x": 119,
+     "y": 33,
      "name": "Cerkiew na skraju stepu"
     },
     {
      "id": "fort-tower-8",
      "kind": "fort-tower",
-     "x": 74,
-     "y": 28
+     "x": 73,
+     "y": 27
     },
     {
      "id": "fort-tower-9",
      "kind": "fort-tower",
-     "x": 74,
-     "y": 41
+     "x": 72,
+     "y": 40
     },
     {
      "id": "burnt-house-10",
      "kind": "burnt-house",
-     "x": 88,
-     "y": 52
+     "x": 87,
+     "y": 51
     },
     {
      "id": "inn-11",
      "kind": "inn",
-     "x": 84,
-     "y": 30,
+     "x": 83,
+     "y": 29,
      "name": "Zajazd „Pod Dwiema Strzałami”"
     },
     {
      "id": "sweep-well-12",
      "kind": "sweep-well",
-     "x": 92,
-     "y": 44
+     "x": 91,
+     "y": 46
     },
     {
      "id": "pillar-shrine-13",
      "kind": "pillar-shrine",
      "x": 64,
      "y": 45
+    },
+    {
+     "id": "fort-cottage0-1",
+     "kind": "cottage0",
+     "x": 109,
+     "y": 31
+    },
+    {
+     "id": "fort-cottage1-1",
+     "kind": "cottage1",
+     "x": 95,
+     "y": 29
+    },
+    {
+     "id": "fort-sweep-well-1",
+     "kind": "sweep-well",
+     "x": 97,
+     "y": 25
+    },
+    {
+     "id": "fort-cargo-1",
+     "kind": "cargo",
+     "x": 111,
+     "y": 25
+    },
+    {
+     "id": "fort-cargo-2",
+     "kind": "cargo",
+     "x": 110,
+     "y": 27
     }
    ],
    "places": [
@@ -3332,7 +3386,7 @@ var e=`{
      "id": "fort-plac",
      "name": "Stary Fort",
      "x": 104,
-     "y": 38,
+     "y": 33,
      "r": 7
     }
    ],
@@ -3498,29 +3552,29 @@ var e=`{
     {
      "id": "idol-3",
      "kind": "idol",
-     "x": 96,
+     "x": 99,
      "y": 46
     },
     {
      "id": "stone-circle-4",
      "kind": "stone-circle",
-     "x": 84,
-     "y": 54,
+     "x": 83,
+     "y": 53,
      "name": "Krąg Starych Bab"
     },
     {
      "id": "placowka",
      "kind": "steppe-tower",
-     "x": 72,
-     "y": 44,
+     "x": 71,
+     "y": 40,
      "name": "Placówka Kulbaki",
      "folk": "east"
     },
     {
      "id": "cottage1-6",
      "kind": "cottage1",
-     "x": 60,
-     "y": 62,
+     "x": 59,
+     "y": 61,
      "name": "Chata zielarki"
     },
     {
@@ -3535,8 +3589,8 @@ var e=`{
     {
      "id": "bryczka",
      "kind": "wagon-wreck",
-     "x": 94,
-     "y": 49,
+     "x": 93,
+     "y": 53,
      "name": "Bryczka marszałka",
      "loot": {
       "wine": 10
@@ -3563,8 +3617,8 @@ var e=`{
     {
      "id": "barrow-12",
      "kind": "barrow",
-     "x": 116,
-     "y": 34,
+     "x": 115,
+     "y": 33,
      "loot": {
       "coin": 6
      }
@@ -3749,10 +3803,10 @@ var e=`{
      "id": "miodowiec",
      "style": "stockade",
      "box": [
-      110,
-      30,
-      122,
-      41
+      112,
+      17,
+      137,
+      42
      ],
      "gate": {
       "side": "u",
@@ -3763,10 +3817,10 @@ var e=`{
      "id": "klosow",
      "style": "stockade",
      "box": [
-      146,
-      28,
-      160,
-      41
+      142,
+      17,
+      167,
+      42
      ],
      "gate": {
       "side": "u",
@@ -3778,8 +3832,8 @@ var e=`{
     {
      "id": "ratusz-m",
      "kind": "town-hall",
-     "x": 115,
-     "y": 33,
+     "x": 121,
+     "y": 21,
      "name": "Ratusz w Miodowcu",
      "guards": 16,
      "folk": "north",
@@ -3792,51 +3846,51 @@ var e=`{
     {
      "id": "burnt-house-2",
      "kind": "burnt-house",
-     "x": 112,
-     "y": 52
+     "x": 113,
+     "y": 51
     },
     {
      "id": "cottage0-3",
      "kind": "cottage0",
-     "x": 118,
-     "y": 52
+     "x": 120,
+     "y": 51
     },
     {
      "id": "cottage1-4",
      "kind": "cottage1",
-     "x": 124,
-     "y": 52
+     "x": 123,
+     "y": 58
     },
     {
      "id": "burnt-house-5",
      "kind": "burnt-house",
-     "x": 126,
-     "y": 42
+     "x": 116,
+     "y": 58
     },
     {
      "id": "cottage1-6",
      "kind": "cottage1",
-     "x": 126,
-     "y": 36
+     "x": 104,
+     "y": 35
     },
     {
      "id": "monastery-7",
      "kind": "monastery",
-     "x": 104,
-     "y": 53,
+     "x": 102,
+     "y": 52,
      "name": "Klasztor Bartników"
     },
     {
      "id": "sweep-well-8",
      "kind": "sweep-well",
-     "x": 122,
-     "y": 46
+     "x": 126,
+     "y": 49
     },
     {
      "id": "ratusz-k",
      "kind": "town-hall",
-     "x": 152,
-     "y": 32,
+     "x": 151,
+     "y": 21,
      "name": "Ratusz w Kłosowie",
      "guards": 18,
      "folk": "north",
@@ -3848,45 +3902,45 @@ var e=`{
     {
      "id": "cottage0-10",
      "kind": "cottage0",
-     "x": 142,
-     "y": 52
+     "x": 143,
+     "y": 57
     },
     {
      "id": "burnt-house-11",
      "kind": "burnt-house",
-     "x": 148,
-     "y": 52
+     "x": 151,
+     "y": 51
     },
     {
      "id": "cottage1-12",
      "kind": "cottage1",
-     "x": 154,
-     "y": 52
+     "x": 158,
+     "y": 51
     },
     {
      "id": "cottage0-13",
      "kind": "cottage0",
-     "x": 160,
-     "y": 52
+     "x": 165,
+     "y": 51
     },
     {
      "id": "ruined-mill-14",
      "kind": "ruined-mill",
-     "x": 138,
-     "y": 40
+     "x": 143,
+     "y": 49
     },
     {
      "id": "church-brick-15",
      "kind": "church-brick",
-     "x": 134,
-     "y": 53,
+     "x": 132,
+     "y": 51,
      "name": "Kościół Świętego Kłosa"
     },
     {
      "id": "bell-tower-16",
      "kind": "bell-tower",
-     "x": 148,
-     "y": 45
+     "x": 150,
+     "y": 58
     },
     {
      "id": "stone-woman-17",
@@ -3898,8 +3952,116 @@ var e=`{
     {
      "id": "runestone-18",
      "kind": "runestone",
-     "x": 142,
-     "y": 46
+     "x": 140,
+     "y": 47
+    },
+    {
+     "id": "miodowiec-cottage0-1",
+     "kind": "cottage0",
+     "x": 115,
+     "y": 21
+    },
+    {
+     "id": "miodowiec-cottage1-1",
+     "kind": "cottage1",
+     "x": 115,
+     "y": 27
+    },
+    {
+     "id": "miodowiec-cottage0-2",
+     "kind": "cottage0",
+     "x": 132,
+     "y": 21
+    },
+    {
+     "id": "miodowiec-cottage1-2",
+     "kind": "cottage1",
+     "x": 132,
+     "y": 27
+    },
+    {
+     "id": "miodowiec-cottage0-3",
+     "kind": "cottage0",
+     "x": 115,
+     "y": 34
+    },
+    {
+     "id": "miodowiec-sweep-well-1",
+     "kind": "sweep-well",
+     "x": 129,
+     "y": 34
+    },
+    {
+     "id": "miodowiec-cargo-1",
+     "kind": "cargo",
+     "x": 133,
+     "y": 33
+    },
+    {
+     "id": "miodowiec-cargo-2",
+     "kind": "cargo",
+     "x": 134,
+     "y": 34
+    },
+    {
+     "id": "miodowiec-beacon-1",
+     "kind": "beacon",
+     "x": 123,
+     "y": 35
+    },
+    {
+     "id": "klosow-cottage0-1",
+     "kind": "cottage0",
+     "x": 145,
+     "y": 21
+    },
+    {
+     "id": "klosow-cottage1-1",
+     "kind": "cottage1",
+     "x": 145,
+     "y": 27
+    },
+    {
+     "id": "klosow-cottage0-2",
+     "kind": "cottage0",
+     "x": 162,
+     "y": 21
+    },
+    {
+     "id": "klosow-cottage1-2",
+     "kind": "cottage1",
+     "x": 162,
+     "y": 27
+    },
+    {
+     "id": "klosow-cottage0-3",
+     "kind": "cottage0",
+     "x": 145,
+     "y": 34
+    },
+    {
+     "id": "klosow-sweep-well-1",
+     "kind": "sweep-well",
+     "x": 159,
+     "y": 34
+    },
+    {
+     "id": "klosow-cargo-1",
+     "kind": "cargo",
+     "x": 163,
+     "y": 33
+    },
+    {
+     "id": "klosow-cargo-2",
+     "kind": "cargo",
+     "x": 164,
+     "y": 34
+    },
+    {
+     "id": "klosow-beacon-1",
+     "kind": "beacon",
+     "x": 153,
+     "y": 35
     }
    ],
    "places": [
@@ -4075,14 +4237,14 @@ var e=`{
      "id": "mury",
      "style": "castle",
      "box": [
-      58,
-      8,
+      45,
+      4,
       70,
-      24
+      25
      ],
      "gate": {
       "side": "u",
-      "at": 64
+      "at": 63
      }
     }
    ],
@@ -4090,8 +4252,8 @@ var e=`{
     {
      "id": "ratusz",
      "kind": "town-hall",
-     "x": 59,
-     "y": 38,
+     "x": 53,
+     "y": 31,
      "name": "Ratusz",
      "guards": 12,
      "folk": "north"
@@ -4099,8 +4261,8 @@ var e=`{
     {
      "id": "targ",
      "kind": "market",
-     "x": 61,
-     "y": 50,
+     "x": 59,
+     "y": 51,
      "name": "Targ",
      "loot": {
       "bread": 12
@@ -4109,386 +4271,326 @@ var e=`{
     {
      "id": "church-brick-3",
      "kind": "church-brick",
-     "x": 66,
-     "y": 53,
+     "x": 67,
+     "y": 52,
      "name": "Kościół Portowy"
     },
     {
      "id": "bell-tower-4",
      "kind": "bell-tower",
-     "x": 52,
-     "y": 38
+     "x": 47,
+     "y": 33
     },
     {
      "id": "burnt-house-5",
      "kind": "burnt-house",
-     "x": 52,
-     "y": 50
+     "x": 50,
+     "y": 49
     },
     {
      "id": "burnt-house-6",
      "kind": "burnt-house",
      "x": 60,
-     "y": 56
+     "y": 59
     },
     {
      "id": "cottage0-7",
      "kind": "cottage0",
-     "x": 52,
+     "x": 50,
      "y": 56
     },
     {
      "id": "burnt-house-8",
      "kind": "burnt-house",
-     "x": 52,
-     "y": 62
+     "x": 50,
+     "y": 63
     },
     {
      "id": "cottage1-9",
      "kind": "cottage1",
-     "x": 60,
-     "y": 62
+     "x": 61,
+     "y": 66
     },
     {
      "id": "burnt-house-10",
      "kind": "burnt-house",
-     "x": 60,
-     "y": 68
+     "x": 61,
+     "y": 73
     },
     {
      "id": "cottage0-11",
      "kind": "cottage0",
-     "x": 52,
-     "y": 69
+     "x": 49,
+     "y": 72
     },
     {
      "id": "burnt-house-12",
      "kind": "burnt-house",
-     "x": 52,
-     "y": 76
+     "x": 67,
+     "y": 80
     },
     {
      "id": "cottage1-13",
      "kind": "cottage1",
-     "x": 61,
-     "y": 76
+     "x": 68,
+     "y": 73
     },
     {
      "id": "burnt-house-14",
      "kind": "burnt-house",
-     "x": 68,
-     "y": 62
+     "x": 70,
+     "y": 64
     },
     {
      "id": "cottage0-15",
      "kind": "cottage0",
      "x": 68,
-     "y": 42
+     "y": 39
     },
     {
      "id": "burnt-house-16",
      "kind": "burnt-house",
-     "x": 75,
-     "y": 28
+     "x": 79,
+     "y": 21
     },
     {
      "id": "cottage1-17",
      "kind": "cottage1",
-     "x": 66,
+     "x": 75,
      "y": 28
     },
     {
      "id": "sweep-well-18",
      "kind": "sweep-well",
-     "x": 54,
-     "y": 46
+     "x": 52,
+     "y": 45
     },
     {
      "id": "pillory-19",
      "kind": "pillory",
-     "x": 64,
-     "y": 42
+     "x": 65,
+     "y": 39
     },
     {
      "id": "zamek",
      "kind": "castle-keep",
-     "x": 62,
-     "y": 12,
+     "x": 54,
+     "y": 7,
      "name": "Zamek Królewski",
      "guards": 26,
      "folk": "north"
     },
     {
-     "id": "castle-wall-u-21",
-     "kind": "castle-wall-u",
-     "x": 48,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-22",
-     "kind": "castle-wall-u",
-     "x": 49,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-23",
-     "kind": "castle-wall-u",
-     "x": 50,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-24",
-     "kind": "castle-wall-u",
-     "x": 51,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-25",
-     "kind": "castle-wall-u",
-     "x": 52,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-26",
-     "kind": "castle-wall-u",
-     "x": 55,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-27",
-     "kind": "castle-wall-u",
-     "x": 59,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-28",
-     "kind": "castle-wall-u",
-     "x": 62,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-29",
-     "kind": "castle-wall-u",
-     "x": 63,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-30",
-     "kind": "castle-wall-u",
-     "x": 64,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-31",
-     "kind": "castle-wall-u",
-     "x": 65,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-32",
-     "kind": "castle-wall-u",
-     "x": 66,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-33",
-     "kind": "castle-wall-u",
-     "x": 67,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-34",
-     "kind": "castle-wall-u",
-     "x": 68,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-35",
-     "kind": "castle-wall-u",
-     "x": 69,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-36",
-     "kind": "castle-wall-u",
-     "x": 70,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-37",
-     "kind": "castle-wall-u",
-     "x": 71,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-38",
-     "kind": "castle-wall-u",
-     "x": 72,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-39",
-     "kind": "castle-wall-u",
-     "x": 73,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-40",
-     "kind": "castle-wall-u",
-     "x": 74,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-41",
-     "kind": "castle-wall-u",
-     "x": 75,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-42",
-     "kind": "castle-wall-u",
-     "x": 76,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-43",
-     "kind": "castle-wall-u",
-     "x": 77,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-44",
-     "kind": "castle-wall-u",
-     "x": 78,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-45",
-     "kind": "castle-wall-u",
-     "x": 79,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-46",
-     "kind": "castle-wall-u",
-     "x": 80,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-47",
-     "kind": "castle-wall-u",
-     "x": 81,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-48",
-     "kind": "castle-wall-u",
-     "x": 82,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-49",
-     "kind": "castle-wall-u",
-     "x": 83,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-50",
-     "kind": "castle-wall-u",
-     "x": 84,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-51",
-     "kind": "castle-wall-u",
-     "x": 85,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-52",
-     "kind": "castle-wall-u",
-     "x": 86,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-53",
-     "kind": "castle-wall-u",
-     "x": 87,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-54",
-     "kind": "castle-wall-u",
-     "x": 88,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-55",
-     "kind": "castle-wall-u",
-     "x": 89,
-     "y": 86
-    },
-    {
-     "id": "castle-round-56",
-     "kind": "castle-round",
-     "x": 53,
-     "y": 86
-    },
-    {
-     "id": "castle-round-57",
-     "kind": "castle-round",
-     "x": 60,
-     "y": 86
-    },
-    {
      "id": "smok",
      "kind": "dragon-bones",
-     "x": 80,
-     "y": 59,
+     "x": 81,
+     "y": 66,
      "name": "Smok Bursztyn"
     },
     {
      "id": "longship-59",
      "kind": "longship",
-     "x": 97,
-     "y": 30
+     "x": 95,
+     "y": 29
     },
     {
      "id": "longship-60",
      "kind": "longship",
-     "x": 90,
-     "y": 46
+     "x": 88,
+     "y": 44
     },
     {
      "id": "longship-61",
      "kind": "longship",
-     "x": 98,
-     "y": 62
+     "x": 96,
+     "y": 60
     },
     {
      "id": "crane-62",
      "kind": "crane",
-     "x": 78,
-     "y": 40
+     "x": 82,
+     "y": 37
     },
     {
      "id": "cargo-63",
      "kind": "cargo",
-     "x": 76,
-     "y": 43
+     "x": 79,
+     "y": 40
     },
     {
      "id": "nets-64",
      "kind": "nets",
-     "x": 80,
+     "x": 85,
      "y": 54
     },
     {
      "id": "zaloga-e",
      "kind": "stone-woman",
      "x": 46,
-     "y": 41,
+     "y": 38,
      "folk": "east"
+    },
+    {
+     "id": "mur-1",
+     "kind": "castle-wall-u",
+     "x": 46,
+     "y": 86
+    },
+    {
+     "id": "mur-2",
+     "kind": "castle-wall-u",
+     "x": 48,
+     "y": 86
+    },
+    {
+     "id": "mur-3",
+     "kind": "castle-round",
+     "x": 50,
+     "y": 85
+    },
+    {
+     "id": "mur-4",
+     "kind": "castle-round",
+     "x": 60,
+     "y": 85
+    },
+    {
+     "id": "mur-5",
+     "kind": "castle-wall-u",
+     "x": 64,
+     "y": 86
+    },
+    {
+     "id": "mur-6",
+     "kind": "castle-wall-u",
+     "x": 66,
+     "y": 86
+    },
+    {
+     "id": "mur-7",
+     "kind": "castle-wall-u",
+     "x": 68,
+     "y": 86
+    },
+    {
+     "id": "mur-8",
+     "kind": "castle-wall-u",
+     "x": 70,
+     "y": 86
+    },
+    {
+     "id": "mur-9",
+     "kind": "castle-wall-u",
+     "x": 72,
+     "y": 86
+    },
+    {
+     "id": "mur-10",
+     "kind": "castle-wall-u",
+     "x": 74,
+     "y": 86
+    },
+    {
+     "id": "mur-11",
+     "kind": "castle-wall-u",
+     "x": 76,
+     "y": 86
+    },
+    {
+     "id": "mur-12",
+     "kind": "castle-wall-u",
+     "x": 78,
+     "y": 86
+    },
+    {
+     "id": "mur-13",
+     "kind": "castle-wall-u",
+     "x": 80,
+     "y": 86
+    },
+    {
+     "id": "mur-14",
+     "kind": "castle-wall-u",
+     "x": 82,
+     "y": 86
+    },
+    {
+     "id": "mur-15",
+     "kind": "castle-wall-u",
+     "x": 84,
+     "y": 86
+    },
+    {
+     "id": "mur-16",
+     "kind": "castle-wall-u",
+     "x": 86,
+     "y": 86
+    },
+    {
+     "id": "mur-17",
+     "kind": "castle-wall-u",
+     "x": 88,
+     "y": 86
+    },
+    {
+     "id": "mur-18",
+     "kind": "castle-wall-u",
+     "x": 90,
+     "y": 86
+    },
+    {
+     "id": "mury-stone-chapel-1",
+     "kind": "stone-chapel",
+     "x": 48,
+     "y": 8
+    },
+    {
+     "id": "mury-cottage1-1",
+     "kind": "cottage1",
+     "x": 65,
+     "y": 13
+    },
+    {
+     "id": "mury-sweep-well-1",
+     "kind": "sweep-well",
+     "x": 66,
+     "y": 20
+    },
+    {
+     "id": "mury-cargo-1",
+     "kind": "cargo",
+     "x": 65,
+     "y": 9
+    },
+    {
+     "id": "mury-cargo-2",
+     "kind": "cargo",
+     "x": 66,
+     "y": 10
+    },
+    {
+     "id": "mury-cottage0-1",
+     "kind": "cottage0",
+     "x": 48,
+     "y": 16
+    },
+    {
+     "id": "nowa-cottage1-1",
+     "kind": "cottage1",
+     "x": 82,
+     "y": 30
+    },
+    {
+     "id": "nowa-cottage0-2",
+     "kind": "cottage0",
+     "x": 75,
+     "y": 76
+    },
+    {
+     "id": "nowa-burnt-house-3",
+     "kind": "burnt-house",
+     "x": 83,
+     "y": 80
     }
    ],
    "places": [
@@ -4671,8 +4773,8 @@ var e=`{
     {
      "id": "ognisko-m",
      "kind": "beacon",
-     "x": 75,
-     "y": 41,
+     "x": 74,
+     "y": 38,
      "name": "Wspólny ogień"
     },
     {
@@ -4690,47 +4792,47 @@ var e=`{
     {
      "id": "inn-4",
      "kind": "inn",
-     "x": 86,
-     "y": 51,
+     "x": 85,
+     "y": 50,
      "name": "Zajazd „Pod Trzecim Drzewem”"
     },
     {
      "id": "pillar-shrine-5",
      "kind": "pillar-shrine",
      "x": 64,
-     "y": 45
+     "y": 44
     },
     {
      "id": "cottage0-6",
      "kind": "cottage0",
-     "x": 100,
-     "y": 28,
+     "x": 99,
+     "y": 27,
      "name": "Szałasy Nordów"
     },
     {
      "id": "cottage1-7",
      "kind": "cottage1",
      "x": 106,
-     "y": 28
+     "y": 27
     },
     {
      "id": "runestone-8",
      "kind": "runestone",
-     "x": 104,
+     "x": 100,
      "y": 34,
      "folk": "north"
     },
     {
      "id": "cargo-9",
      "kind": "cargo",
-     "x": 108,
+     "x": 110,
      "y": 34
     },
     {
      "id": "steppe-tower-10",
      "kind": "steppe-tower",
-     "x": 116,
-     "y": 54,
+     "x": 115,
+     "y": 53,
      "name": "Placówka Kulbaki",
      "folk": "east"
     },
@@ -4743,15 +4845,15 @@ var e=`{
     {
      "id": "cemetery-12",
      "kind": "cemetery",
-     "x": 56,
-     "y": 64,
+     "x": 52,
+     "y": 58,
      "name": "Pole bitwy"
     },
     {
      "id": "barrow-13",
      "kind": "barrow",
-     "x": 60,
-     "y": 70,
+     "x": 63,
+     "y": 69,
      "loot": {
       "weapon": 4,
       "armor": 3
@@ -4760,8 +4862,8 @@ var e=`{
     {
      "id": "burnt-house-14",
      "kind": "burnt-house",
-     "x": 94,
-     "y": 60
+     "x": 93,
+     "y": 59
     }
    ],
    "places": [
@@ -4944,15 +5046,15 @@ var e=`{
     {
      "id": "beacon-1",
      "kind": "beacon",
-     "x": 104,
-     "y": 51,
+     "x": 101,
+     "y": 50,
      "name": "Pierwsze ognisko"
     },
     {
      "id": "wagon-wreck-2",
      "kind": "wagon-wreck",
-     "x": 99,
-     "y": 50,
+     "x": 98,
+     "y": 49,
      "name": "Wóz, któremu się odechciało",
      "loot": {
       "bread": 10,
@@ -4968,67 +5070,67 @@ var e=`{
     {
      "id": "burnt-house-4",
      "kind": "burnt-house",
-     "x": 136,
-     "y": 50,
+     "x": 135,
+     "y": 49,
      "name": "Przylesie pod śniegiem"
     },
     {
      "id": "cottage0-5",
      "kind": "cottage0",
      "x": 142,
-     "y": 50
+     "y": 53
     },
     {
      "id": "cottage1-6",
      "kind": "cottage1",
      "x": 136,
-     "y": 43
+     "y": 42
     },
     {
      "id": "cottage0-7",
      "kind": "cottage0",
-     "x": 142,
-     "y": 43
+     "x": 143,
+     "y": 39
     },
     {
      "id": "sweep-well-8",
      "kind": "sweep-well",
-     "x": 147,
-     "y": 46,
+     "x": 149,
+     "y": 45,
      "name": "Studnia Bogny"
     },
     {
      "id": "inn-9",
      "kind": "inn",
-     "x": 160,
-     "y": 50,
+     "x": 159,
+     "y": 49,
      "name": "Zajazd bez karczmarza"
     },
     {
      "id": "cemetery-10",
      "kind": "cemetery",
-     "x": 168,
-     "y": 43
+     "x": 167,
+     "y": 41
     },
     {
      "id": "bell-tower-11",
      "kind": "bell-tower",
-     "x": 184,
-     "y": 44,
+     "x": 182,
+     "y": 43,
      "name": "Dzwonnica na Zakręcie"
     },
     {
      "id": "beacon-12",
      "kind": "beacon",
-     "x": 190,
-     "y": 51,
+     "x": 189,
+     "y": 53,
      "name": "Trzecie ognisko"
     },
     {
      "id": "barrow-13",
      "kind": "barrow",
-     "x": 84,
-     "y": 30,
+     "x": 83,
+     "y": 29,
      "loot": {
       "coat": 4
      }
@@ -5037,7 +5139,7 @@ var e=`{
      "id": "ruined-mill-14",
      "kind": "ruined-mill",
      "x": 122,
-     "y": 36
+     "y": 35
     },
     {
      "id": "fallen-log-15",
@@ -5219,16 +5321,16 @@ var e=`{
     {
      "id": "steppe-tower-1",
      "kind": "steppe-tower",
-     "x": 84,
-     "y": 42,
+     "x": 81,
+     "y": 38,
      "name": "Wieża Kulbaki",
      "folk": "east"
     },
     {
      "id": "orthodox-2",
      "kind": "orthodox",
-     "x": 90,
-     "y": 40,
+     "x": 87,
+     "y": 35,
      "name": "Cerkiew na Kurhanie"
     },
     {
@@ -5242,7 +5344,7 @@ var e=`{
      "id": "stone-circle-4",
      "kind": "stone-circle",
      "x": 108,
-     "y": 36,
+     "y": 35,
      "name": "Krąg Zaspanych Bab"
     },
     {
@@ -5260,8 +5362,8 @@ var e=`{
     {
      "id": "barrow-7",
      "kind": "barrow",
-     "x": 70,
-     "y": 62,
+     "x": 69,
+     "y": 61,
      "loot": {
       "coin": 12
      }
@@ -5269,8 +5371,8 @@ var e=`{
     {
      "id": "barrow-8",
      "kind": "barrow",
-     "x": 114,
-     "y": 62,
+     "x": 113,
+     "y": 61,
      "loot": {
       "wine": 10,
       "horse": 2
@@ -5279,8 +5381,8 @@ var e=`{
     {
      "id": "sweep-well-9",
      "kind": "sweep-well",
-     "x": 138,
-     "y": 46,
+     "x": 134,
+     "y": 45,
      "name": "Ostatnia studnia"
     },
     {
@@ -5463,8 +5565,8 @@ var e=`{
     {
      "id": "ratusz",
      "kind": "town-hall",
-     "x": 59,
-     "y": 38,
+     "x": 57,
+     "y": 31,
      "name": "Ratusz",
      "loot": {
       "coin": 10
@@ -5473,8 +5575,8 @@ var e=`{
     {
      "id": "targ",
      "kind": "market",
-     "x": 61,
-     "y": 50,
+     "x": 59,
+     "y": 51,
      "name": "Targ",
      "loot": {
       "bread": 16,
@@ -5484,111 +5586,111 @@ var e=`{
     {
      "id": "church-brick-3",
      "kind": "church-brick",
-     "x": 66,
-     "y": 53,
+     "x": 67,
+     "y": 52,
      "name": "Kościół Portowy"
     },
     {
      "id": "bell-tower-4",
      "kind": "bell-tower",
-     "x": 52,
-     "y": 38
+     "x": 50,
+     "y": 33
     },
     {
      "id": "burnt-house-5",
      "kind": "burnt-house",
-     "x": 52,
-     "y": 50
+     "x": 50,
+     "y": 49
     },
     {
      "id": "burnt-house-6",
      "kind": "burnt-house",
      "x": 60,
-     "y": 56
+     "y": 59
     },
     {
      "id": "cottage0-7",
      "kind": "cottage0",
-     "x": 52,
+     "x": 50,
      "y": 56
     },
     {
      "id": "burnt-house-8",
      "kind": "burnt-house",
-     "x": 52,
-     "y": 62
+     "x": 50,
+     "y": 63
     },
     {
      "id": "cottage1-9",
      "kind": "cottage1",
-     "x": 60,
-     "y": 62
+     "x": 61,
+     "y": 66
     },
     {
      "id": "burnt-house-10",
      "kind": "burnt-house",
-     "x": 60,
-     "y": 68
+     "x": 61,
+     "y": 73
     },
     {
      "id": "cottage0-11",
      "kind": "cottage0",
-     "x": 52,
-     "y": 69
+     "x": 49,
+     "y": 72
     },
     {
      "id": "burnt-house-12",
      "kind": "burnt-house",
-     "x": 52,
-     "y": 76
+     "x": 67,
+     "y": 80
     },
     {
      "id": "cottage1-13",
      "kind": "cottage1",
-     "x": 61,
-     "y": 76
+     "x": 68,
+     "y": 73
     },
     {
      "id": "burnt-house-14",
      "kind": "burnt-house",
-     "x": 68,
-     "y": 62
+     "x": 69,
+     "y": 64
     },
     {
      "id": "cottage0-15",
      "kind": "cottage0",
      "x": 68,
-     "y": 42
+     "y": 39
     },
     {
      "id": "burnt-house-16",
      "kind": "burnt-house",
-     "x": 75,
-     "y": 28
+     "x": 79,
+     "y": 21
     },
     {
      "id": "cottage1-17",
      "kind": "cottage1",
-     "x": 66,
-     "y": 28
+     "x": 67,
+     "y": 21
     },
     {
      "id": "sweep-well-18",
      "kind": "sweep-well",
-     "x": 54,
-     "y": 46
+     "x": 52,
+     "y": 45
     },
     {
      "id": "pillory-19",
      "kind": "pillory",
-     "x": 64,
-     "y": 42
+     "x": 65,
+     "y": 40
     },
     {
      "id": "zamek",
      "kind": "castle-keep",
-     "x": 62,
-     "y": 12,
+     "x": 54,
+     "y": 8,
      "name": "Zamek Królewski",
      "loot": {
       "coat": 6,
@@ -5596,271 +5698,175 @@ var e=`{
      }
     },
     {
-     "id": "castle-wall-u-21",
-     "kind": "castle-wall-u",
-     "x": 48,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-22",
-     "kind": "castle-wall-u",
-     "x": 49,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-23",
-     "kind": "castle-wall-u",
-     "x": 50,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-24",
-     "kind": "castle-wall-u",
-     "x": 51,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-25",
-     "kind": "castle-wall-u",
-     "x": 52,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-26",
-     "kind": "castle-wall-u",
-     "x": 55,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-27",
-     "kind": "castle-wall-u",
-     "x": 59,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-28",
-     "kind": "castle-wall-u",
-     "x": 62,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-29",
-     "kind": "castle-wall-u",
-     "x": 63,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-30",
-     "kind": "castle-wall-u",
-     "x": 64,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-31",
-     "kind": "castle-wall-u",
-     "x": 65,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-32",
-     "kind": "castle-wall-u",
-     "x": 66,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-33",
-     "kind": "castle-wall-u",
-     "x": 67,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-34",
-     "kind": "castle-wall-u",
-     "x": 68,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-35",
-     "kind": "castle-wall-u",
-     "x": 69,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-36",
-     "kind": "castle-wall-u",
-     "x": 70,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-37",
-     "kind": "castle-wall-u",
-     "x": 71,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-38",
-     "kind": "castle-wall-u",
-     "x": 72,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-39",
-     "kind": "castle-wall-u",
-     "x": 73,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-40",
-     "kind": "castle-wall-u",
-     "x": 74,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-41",
-     "kind": "castle-wall-u",
-     "x": 75,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-42",
-     "kind": "castle-wall-u",
-     "x": 76,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-43",
-     "kind": "castle-wall-u",
-     "x": 77,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-44",
-     "kind": "castle-wall-u",
-     "x": 78,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-45",
-     "kind": "castle-wall-u",
-     "x": 79,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-46",
-     "kind": "castle-wall-u",
-     "x": 80,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-47",
-     "kind": "castle-wall-u",
-     "x": 81,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-48",
-     "kind": "castle-wall-u",
-     "x": 82,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-49",
-     "kind": "castle-wall-u",
-     "x": 83,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-50",
-     "kind": "castle-wall-u",
-     "x": 84,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-51",
-     "kind": "castle-wall-u",
-     "x": 85,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-52",
-     "kind": "castle-wall-u",
-     "x": 86,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-53",
-     "kind": "castle-wall-u",
-     "x": 87,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-54",
-     "kind": "castle-wall-u",
-     "x": 88,
-     "y": 86
-    },
-    {
-     "id": "castle-wall-u-55",
-     "kind": "castle-wall-u",
-     "x": 89,
-     "y": 86
-    },
-    {
-     "id": "castle-round-56",
-     "kind": "castle-round",
-     "x": 53,
-     "y": 86
-    },
-    {
-     "id": "castle-round-57",
-     "kind": "castle-round",
-     "x": 60,
-     "y": 86
-    },
-    {
      "id": "smok",
      "kind": "dragon-bones",
-     "x": 80,
-     "y": 59,
+     "x": 81,
+     "y": 49,
      "name": "Smok Bursztyn"
     },
     {
      "id": "crane-62",
      "kind": "crane",
-     "x": 78,
-     "y": 40
+     "x": 82,
+     "y": 37
     },
     {
      "id": "cargo-63",
      "kind": "cargo",
-     "x": 76,
-     "y": 43
+     "x": 79,
+     "y": 40
     },
     {
      "id": "nets-64",
      "kind": "nets",
-     "x": 80,
-     "y": 54
+     "x": 85,
+     "y": 58
     },
     {
      "id": "cemetery-91",
      "kind": "cemetery",
-     "x": 84,
-     "y": 72,
+     "x": 77,
+     "y": 76,
      "name": "Cmentarz wojenny"
     },
     {
      "id": "crypt-92",
      "kind": "crypt",
-     "x": 82,
-     "y": 77,
+     "x": 91,
+     "y": 81,
      "name": "Krypta Panny Zimnej"
     },
     {
      "id": "cemetery-93",
      "kind": "cemetery",
-     "x": 88,
+     "x": 76,
      "y": 68
+    },
+    {
+     "id": "mur-1",
+     "kind": "castle-wall-u",
+     "x": 46,
+     "y": 86
+    },
+    {
+     "id": "mur-2",
+     "kind": "castle-wall-u",
+     "x": 48,
+     "y": 86
+    },
+    {
+     "id": "mur-3",
+     "kind": "castle-round",
+     "x": 50,
+     "y": 85
+    },
+    {
+     "id": "mur-4",
+     "kind": "castle-round",
+     "x": 60,
+     "y": 85
+    },
+    {
+     "id": "mur-5",
+     "kind": "castle-wall-u",
+     "x": 64,
+     "y": 86
+    },
+    {
+     "id": "mur-6",
+     "kind": "castle-wall-u",
+     "x": 66,
+     "y": 86
+    },
+    {
+     "id": "mur-7",
+     "kind": "castle-wall-u",
+     "x": 68,
+     "y": 86
+    },
+    {
+     "id": "mur-8",
+     "kind": "castle-wall-u",
+     "x": 70,
+     "y": 86
+    },
+    {
+     "id": "mur-9",
+     "kind": "castle-wall-u",
+     "x": 72,
+     "y": 86
+    },
+    {
+     "id": "mur-10",
+     "kind": "castle-wall-u",
+     "x": 74,
+     "y": 86
+    },
+    {
+     "id": "mur-11",
+     "kind": "castle-wall-u",
+     "x": 76,
+     "y": 86
+    },
+    {
+     "id": "mur-12",
+     "kind": "castle-wall-u",
+     "x": 78,
+     "y": 86
+    },
+    {
+     "id": "mur-13",
+     "kind": "castle-wall-u",
+     "x": 80,
+     "y": 86
+    },
+    {
+     "id": "mur-14",
+     "kind": "castle-wall-u",
+     "x": 82,
+     "y": 86
+    },
+    {
+     "id": "mur-15",
+     "kind": "castle-wall-u",
+     "x": 84,
+     "y": 86
+    },
+    {
+     "id": "mur-16",
+     "kind": "castle-wall-u",
+     "x": 86,
+     "y": 86
+    },
+    {
+     "id": "mur-17",
+     "kind": "castle-wall-u",
+     "x": 88,
+     "y": 86
+    },
+    {
+     "id": "mur-18",
+     "kind": "castle-wall-u",
+     "x": 90,
+     "y": 86
+    },
+    {
+     "id": "nowa-cottage1-1",
+     "kind": "cottage1",
+     "x": 80,
+     "y": 30
+    },
+    {
+     "id": "nowa-cottage0-2",
+     "kind": "cottage0",
+     "x": 91,
+     "y": 74
+    },
+    {
+     "id": "nowa-burnt-house-3",
+     "kind": "burnt-house",
+     "x": 72,
+     "y": 78
     }
    ],
    "places": [
@@ -6050,9 +6056,9 @@ var e=`{
      "id": "fort",
      "style": "stockade",
      "box": [
-      98,
-      30,
-      110,
+      93,
+      20,
+      114,
       41
      ],
      "gate": {
@@ -6065,8 +6071,8 @@ var e=`{
     {
      "id": "stary-fort",
      "kind": "fort-hall",
-     "x": 103,
-     "y": 33,
+     "x": 100,
+     "y": 24,
      "name": "Ostatni Fort",
      "loot": {
       "coat": 8,
@@ -6077,7 +6083,7 @@ var e=`{
     {
      "id": "steppe-tower-2",
      "kind": "steppe-tower",
-     "x": 116,
+     "x": 119,
      "y": 42
     },
     {
@@ -6097,52 +6103,52 @@ var e=`{
     {
      "id": "beacon-5",
      "kind": "beacon",
-     "x": 109,
-     "y": 39
+     "x": 96,
+     "y": 36
     },
     {
      "id": "cargo-6",
      "kind": "cargo",
-     "x": 100,
-     "y": 32
+     "x": 110,
+     "y": 24
     },
     {
      "id": "orthodox-7",
      "kind": "orthodox",
-     "x": 120,
-     "y": 34,
+     "x": 119,
+     "y": 33,
      "name": "Cerkiew na skraju stepu"
     },
     {
      "id": "fort-tower-8",
      "kind": "fort-tower",
-     "x": 74,
-     "y": 28
+     "x": 73,
+     "y": 27
     },
     {
      "id": "fort-tower-9",
      "kind": "fort-tower",
-     "x": 74,
-     "y": 41
+     "x": 72,
+     "y": 40
     },
     {
      "id": "burnt-house-10",
      "kind": "burnt-house",
-     "x": 88,
-     "y": 52
+     "x": 93,
+     "y": 51
     },
     {
      "id": "inn-11",
      "kind": "inn",
-     "x": 84,
-     "y": 30,
+     "x": 83,
+     "y": 29,
      "name": "Zajazd „Pod Dwiema Strzałami”"
     },
     {
      "id": "sweep-well-12",
      "kind": "sweep-well",
-     "x": 92,
-     "y": 44
+     "x": 91,
+     "y": 46
     },
     {
      "id": "pillar-shrine-13",
@@ -6153,22 +6159,52 @@ var e=`{
     {
      "id": "beacon-91",
      "kind": "beacon",
-     "x": 107,
-     "y": 38,
+     "x": 106,
+     "y": 34,
      "name": "Ogień dla ostatniego wozu"
     },
     {
      "id": "cemetery-92",
      "kind": "cemetery",
-     "x": 86,
-     "y": 56
+     "x": 85,
+     "y": 55
     },
     {
      "id": "runestone-93",
      "kind": "runestone",
      "x": 114,
-     "y": 48,
+     "y": 47,
      "folk": "north"
+    },
+    {
+     "id": "fort-cottage0-1",
+     "kind": "cottage0",
+     "x": 109,
+     "y": 31
+    },
+    {
+     "id": "fort-cottage1-1",
+     "kind": "cottage1",
+     "x": 95,
+     "y": 29
+    },
+    {
+     "id": "fort-sweep-well-1",
+     "kind": "sweep-well",
+     "x": 97,
+     "y": 25
+    },
+    {
+     "id": "fort-cargo-1",
+     "kind": "cargo",
+     "x": 111,
+     "y": 25
+    },
+    {
+     "id": "fort-cargo-2",
+     "kind": "cargo",
+     "x": 110,
+     "y": 27
     }
    ],
    "places": [
@@ -6190,7 +6226,7 @@ var e=`{
      "id": "fort-plac",
      "name": "Ostatni Fort",
      "x": 104,
-     "y": 38,
+     "y": 33,
      "r": 7
     }
    ],
@@ -6201,7 +6237,7 @@ var e=`{
   {
    "id": "ucieczka-ze-stolicy",
    "title": "Ucieczka ze stolicy",
-   "about": "Nordowie plądrują Liyę. Zbierz ludzi i wyprowadź ich z miasta, zanim zamkną ostatnią bramę.",
+   "about": "Nordowie plądrują Liyę. Zbierz ludzi na rynku i wyprowadź ich z miasta, zanim zamknie się ostatnia brama.",
    "map": "stolica",
    "at": [
     53,
@@ -6219,7 +6255,7 @@ var e=`{
    "goals": [
     {
      "id": "rynek",
-     "text": "Dojdź bohaterem na rynek",
+     "text": "Zaprowadź bohatera na rynek",
      "when": {
       "kind": "reach",
       "place": "rynek",
@@ -6306,12 +6342,12 @@ var e=`{
    ],
    "intro": "ucieczka",
    "outro": "brama",
-   "hint": "Rynek jest na wschodzie, za mostem. Najpierw idź tam bohaterem."
+   "hint": "Rynek jest na wschodzie, za mostem. Najpierw zaprowadź tam bohatera."
   },
   {
    "id": "przelecz",
    "title": "Przełęcz Trzech Zięciów",
-   "about": "Mała wieś przyjęła uciekinierów. Rozbuduj ją i broń przełęczy, aż zjawi się ktoś, kto poradzi sobie z potworem w lesie.",
+   "about": "Mała wieś przyjęła uciekinierów. Rozbuduj ją i broń przełęczy, aż znajdzie się ktoś, kto poradzi sobie z potworem w lesie.",
    "map": "przylesie",
    "at": [
     20,
@@ -6341,7 +6377,7 @@ var e=`{
    "goals": [
     {
      "id": "lesniczy",
-     "text": "Postaw leśniczówkę: z drewna jest wszystko inne",
+     "text": "Postaw leśniczówkę, bo drewno jest potrzebne do wszystkiego",
      "when": {
       "kind": "build",
       "building": "forester",
@@ -6359,7 +6395,7 @@ var e=`{
     },
     {
      "id": "szkola",
-     "text": "Postaw szkołę, żeby mieć więcej rąk do pracy",
+     "text": "Postaw szkołę, żeby przybyło rąk do pracy",
      "when": {
       "kind": "build",
       "building": "school",
@@ -6389,7 +6425,7 @@ var e=`{
     },
     {
      "id": "ludzie",
-     "text": "Wyszkol osadników: niech będzie ich 26",
+     "text": "Wyszkol osadników, niech będzie ich 26",
      "when": {
       "kind": "people",
       "count": 26
@@ -6409,7 +6445,7 @@ var e=`{
       {
        "kind": "say",
        "who": "bogna",
-       "text": "Najpierw leśniczówka i kamieniołom. Reszta wsi stoi na drewnie i kamieniu, dosłownie."
+       "text": "Najpierw leśniczówka i kamieniołom. Bez drewna i kamienia nie postawisz niczego więcej."
       }
      ]
     },
@@ -6423,7 +6459,7 @@ var e=`{
       {
        "kind": "say",
        "who": "wachmistrz",
-       "text": "Wybierz armię, naciśnij „Prowiant”, a gdy się spakuje, stuknij przełęcz. Rabusie nie czekają, aż skończymy dach."
+       "text": "Wybierz armię i naciśnij „Prowiant”. Gdy się spakują, stuknij przełęcz. Rabusie nie zaczekają, aż skończymy dach."
       }
      ]
     },
@@ -6437,7 +6473,7 @@ var e=`{
       {
        "kind": "say",
        "who": "bogna",
-       "text": "Teraz szkoła. Bez tragarzy chleb leży w piekarni, a wieś głoduje obok niego. Zamów od razu kilku."
+       "text": "Teraz szkoła. Gdy brakuje tragarzy, chleb leży w piekarni, a wieś głoduje za ścianą. Zamów od razu kilku."
       },
       {
        "kind": "goal",
@@ -6455,7 +6491,7 @@ var e=`{
       {
        "kind": "say",
        "who": "wachmistrz",
-       "text": "Pora na koszary. Broń czeka w magazynie, a żołnierz bierze się z osadnika. Kto pójdzie na wojnę, ten nie nosi chleba."
+       "text": "Pora na koszary. Broń leży w magazynie, a żołnierza bierze się z osadników. Pamiętaj: kto poszedł do wojska, ten już nie nosi chleba."
       },
       {
        "kind": "goal",
@@ -6480,7 +6516,7 @@ var e=`{
       {
        "kind": "say",
        "who": "wachmistrz",
-       "text": "Na przełęczy naciśnij „Obóz”. Tragarze będą tam donosić jedzenie z magazynu. Bez obozu wojsko zje plecaki, a potem zacznie patrzeć na konie."
+       "text": "Na przełęczy naciśnij „Obóz”. Tragarze będą tam donosić jedzenie z magazynu. Bez obozu wojsko zje zapasy z plecaków, a potem zacznie dziwnie patrzeć na konie."
       }
      ]
     },
@@ -6494,7 +6530,7 @@ var e=`{
       {
        "kind": "say",
        "who": "bogna",
-       "text": "Pole, młyn, piekarnia: tak powstaje chleb. Gdy ludzi przybywa, dostaw drugie pole. Głodny pracuje wolno i dużo gada."
+       "text": "Pole, młyn, piekarnia: tak powstaje chleb. Gdy ludzi przybywa, postaw drugie pole. Głodny pracuje powoli, za to narzeka szybko."
       }
      ]
     },
@@ -6525,7 +6561,7 @@ var e=`{
       {
        "kind": "say",
        "who": "warcislaw",
-       "text": "Szron w środku lata. Mój dziad by powiedział, że to na wojnę. Ale on o wszystkim tak mówił."
+       "text": "Szron w środku lata. Dziad mówił, że to na wojnę. Ale on tak mówił o wszystkim, nawet o grzybach."
       }
      ]
     }
@@ -6537,7 +6573,7 @@ var e=`{
   {
    "id": "straznik-przejscia",
    "title": "Strażnik przejścia",
-   "about": "W lesie za przełęczą siedzi leszy, wielki jak stodoła. Zdzichu się nim zajmie, ale nie sam. Zbierz wojsko, nakarm je i przeprowadź wszystkich przez las.",
+   "about": "W lesie za przełęczą siedzi leszy, wielki jak stodoła. Zdzichu sobie z nim poradzi, ale nie sam. Zbierz wojsko, nakarm je i przeprowadź wszystkich przez las.",
    "map": "przejscie",
    "at": [
     24,
@@ -6645,7 +6681,7 @@ var e=`{
       {
        "kind": "say",
        "who": "zdzichu",
-       "text": "Na leszego potrzeba mnie i kilkunastu ludzi. Ja tnę, oni go zajmują. Zbierzcie wojsko, a ja tymczasem naostrzę miecz. I zjem."
+       "text": "Leszego trzeba czymś zająć. Najlepiej kilkunastoma ludźmi. Zbierzcie ich, a ja tymczasem naostrzę miecz. I zjem."
       }
      ]
     },
@@ -6662,7 +6698,7 @@ var e=`{
       {
        "kind": "say",
        "who": "zdzichu",
-       "text": "Szesnastu, dobrze liczę? To ruszamy. Droga na wschód, a tam na lewo od smrodu."
+       "text": "Szesnastu. Może być. Droga na wschód, a dalej prowadzi zapach."
       }
      ]
     },
@@ -6676,7 +6712,7 @@ var e=`{
       {
        "kind": "say",
        "who": "wachmistrz",
-       "text": "Las jest daleko od wsi. Przed marszem naciśnij „Prowiant”, a na miejscu „Obóz”. Droga trwa dłużej niż kanapka."
+       "text": "Leże jest daleko od wsi. Przed marszem naciśnij „Prowiant”, a na miejscu „Obóz”. Głodny żołnierz bije się tylko o miskę."
       }
      ]
     },
@@ -6738,7 +6774,7 @@ var e=`{
       {
        "kind": "say",
        "who": "bogna",
-       "text": "W lesie coś świeci. Oby to były świetliki. Duże, parzyste świetliki."
+       "text": "W lesie coś świeci. Oby świetliki. Duże świetliki, po dwa obok siebie."
       }
      ]
     }
@@ -6756,7 +6792,7 @@ var e=`{
   {
    "id": "klosow",
    "title": "Młyny Kłosowa",
-   "about": "Pod miastem młynów zaczynasz prawie od zera. Wezbrana rzeka odcięła Nordów: zbuduj wieś i wykuj broń, a gdy woda opadnie, idź na ich obóz.",
+   "about": "Pod miastem młynów zaczynasz prawie od zera. Wezbrana rzeka zatrzymała Nordów po drugiej stronie. Zbuduj wieś i wykuj broń, a gdy woda opadnie, uderz na ich obóz.",
    "map": "klosow",
    "at": [
     39,
@@ -6805,7 +6841,7 @@ var e=`{
     },
     {
      "id": "wojsko",
-     "text": "Uzbrój się: zbierz 30 żołnierzy",
+     "text": "Uzbrój wieś: zbierz 30 żołnierzy",
      "when": {
       "kind": "soldiers",
       "count": 30
@@ -6843,7 +6879,7 @@ var e=`{
       {
        "kind": "say",
        "who": "bogna",
-       "text": "Mamy magazyn, karczmę i jedno pole. Reszta to łąka i dobre chęci. Przy wsi jest złoto, więc nie stawcie na nim obory. Zaraz wyleje rzeka i zamknie mosty. Nordowie zostaną po tamtej stronie, a my mamy kwadrans na budowę."
+       "text": "Mamy magazyn, karczmę i jedno pole. Reszta to łąka i dobre chęci. Przy wsi jest złoto, więc nie zabudujcie go oborą. Rzeka zaraz wyleje i nikt nie przejdzie przez most. To nasz czas na budowę."
       }
      ]
     },
@@ -6857,7 +6893,7 @@ var e=`{
       {
        "kind": "say",
        "who": "rajczyni",
-       "text": "Chleb leży w piekarni, bo nie ma go kto nosić. Szkoła niech uczy kilku naraz. U nas najpierw uczono nosić, potem czytać. Na czytanie nie starczyło czasu."
+       "text": "Chleb leży w piekarni, bo nie ma go kto nosić. Niech szkoła uczy po kilku naraz. Najpierw nosić, potem czytać. Czytanie nie ucieknie."
       }
      ]
     },
@@ -6880,7 +6916,7 @@ var e=`{
       {
        "kind": "say",
        "who": "rajczyni",
-       "text": "Rzeka wylała, mosty pod wodą. Młyny stoją przy samym brzegu. Tradycja."
+       "text": "Rzeka wezbrała! Most ledwo stoi, nikt przez niego nie przejdzie, dopóki woda nie opadnie. A młyny, jak zwykle, po kolana w wodzie."
       }
      ]
     },
@@ -6894,7 +6930,7 @@ var e=`{
       {
        "kind": "say",
        "who": "wachmistrz",
-       "text": "Woda opada, mosty puszczają. Teraz przyjdą. Ustaw wojsko przy moście."
+       "text": "Woda opada, most znowu wolny. Teraz przyjdą. Ustaw przy nim wojsko."
       }
      ]
     },
@@ -6908,7 +6944,7 @@ var e=`{
       {
        "kind": "say",
        "who": "rajczyni",
-       "text": "Własna moneta! Z jednej strony kłos, z drugiej rajca. Kłos wyszedł ładniej."
+       "text": "Własna moneta! Z jednej strony kłos, z drugiej rajca. Kłos wyszedł podobny."
       },
       {
        "kind": "goal",
@@ -6944,7 +6980,7 @@ var e=`{
       {
        "kind": "say",
        "who": "rajca",
-       "text": "Sześciu Nordów siedzi w piwnicy z ogórkami. Oddali broń za otwieracz."
+       "text": "Sześciu Nordów siedzi w piwnicy z ogórkami. Oddali broń za to, żeby im otworzyć drzwi."
       },
       {
        "kind": "gift",
@@ -6965,7 +7001,7 @@ var e=`{
       {
        "kind": "say",
        "who": "rajczyni",
-       "text": "Miasto widziało, że się nie boisz. Kilku chłopaków prosi o piki."
+       "text": "Ludzie widzieli, że nie oddajemy kluczy. Kilku chłopaków przyszło prosić o piki."
       },
       {
        "kind": "soldiers",
@@ -6984,7 +7020,7 @@ var e=`{
       {
        "kind": "say",
        "who": "wachmistrz",
-       "text": "Tylu nas jeszcze nie było. Teraz my złożymy im wizytę. Obóz jest na północnym wschodzie, a po drodze trzeba jeść."
+       "text": "Tylu nas jeszcze nie było. Teraz to my złożymy im wizytę. Obóz stoi na północnym wschodzie. Weź prowiant, bo droga długa."
       },
       {
        "kind": "goal",
@@ -7006,7 +7042,7 @@ var e=`{
       {
        "kind": "say",
        "who": "wachmistrz",
-       "text": "W obozie same koce i drewno. Kto idzie na wojnę z pierzyną?"
+       "text": "W obozie są same koce i drewno. Kto idzie na wojnę z pierzyną?"
       }
      ]
     }
@@ -7023,7 +7059,7 @@ var e=`{
   {
    "id": "miodowiec",
    "title": "Światła Miodowca",
-   "about": "Tego miasta nie da się obronić na zawsze. Zbuduj wieś i wojsko, trzymaj bramę, aż odjadą wozy, i przebij się na wschód.",
+   "about": "Miodowca nie da się obronić na zawsze. Zbuduj wieś i wojsko, trzymaj bramę, aż odjadą wozy, i przebij się na wschód.",
    "map": "miodowiec",
    "at": [
     58,
@@ -7112,7 +7148,7 @@ var e=`{
       {
        "kind": "say",
        "who": "bogna",
-       "text": "Budujemy trzecią wieś w tym roku. Nabieram wprawy, ale nie chcę jej mieć."
+       "text": "Trzecia wieś w tym roku. Nabieram wprawy, a wolałabym nie musieć."
       }
      ]
     },
@@ -7129,7 +7165,7 @@ var e=`{
       {
        "kind": "say",
        "who": "bartnik",
-       "text": "Zimny deszcz latem. Miód zgęstniał w beczkach. Tego nie było nawet za dziadka."
+       "text": "Zimny deszcz w środku lata. Miód zgęstniał w beczkach. Tego nie pamiętają nawet starzy bracia."
       }
      ]
     },
@@ -7143,7 +7179,7 @@ var e=`{
       {
        "kind": "say",
        "who": "wachmistrz",
-       "text": "Wystarczy nas, żeby zamknąć drogę przy moście. Wozy ładują się w mieście, a my stajemy w bramie. Weź prowiant na zapas, rzeka rośnie."
+       "text": "Jest nas dość, żeby zamknąć drogę. Wozy ładują się w mieście, a my stajemy w bramie. Weź prowiant na zapas, bo rzeka rośnie."
       },
       {
        "kind": "goal",
@@ -7175,7 +7211,7 @@ var e=`{
       {
        "kind": "say",
        "who": "bartnik",
-       "text": "Rzeka zabrała most! Tragarze nie przejdą. Wojsko przy bramie ma tylko to, co wzięło ze sobą."
+       "text": "Rzeka wezbrała, most grozi zawaleniem! Tragarze nie przejdą. Wojsko przy bramie ma tylko to, co wzięło ze sobą."
       }
      ]
     },
@@ -7220,7 +7256,7 @@ var e=`{
       {
        "kind": "say",
        "who": "wachmistrz",
-       "text": "Od północy idzie cała ich armia. Dziesięć minut i zostaniemy tu na stałe."
+       "text": "Od północy idzie cała ich armia. Za dziesięć minut zamkną nam drogę."
       }
      ]
     },
@@ -7241,7 +7277,7 @@ var e=`{
    ],
    "intro": "miod",
    "outro": "na-wschod",
-   "hint": "Najpierw wieś i wojsko. Brama Miodowca jest za mostem, na wschód od wsi. Gdy odjadą wozy, zostanie Ci 25 minut na przebicie się.",
+   "hint": "Najpierw wieś i wojsko. Brama Miodowca jest za mostem, na wschód od wsi. Gdy odjadą wozy, będziesz mieć 25 minut, żeby się przebić.",
    "climate": {
     "falls": "rain",
     "force": 1,
@@ -7251,7 +7287,7 @@ var e=`{
   {
    "id": "straszny-las",
    "title": "Straszny Las",
-   "about": "Miasta przepadły, zostaje las. Zbuduj osadę na polanie, przetrwaj noce i pokonaj Wójta Kudłacza, który pilnuje drogi na wschód.",
+   "about": "Miasta przepadły, został las. Zbuduj osadę na polanie, przetrwaj noce i pokonaj Wójta Kudłacza, który pilnuje drogi na wschód.",
    "map": "straszny-las",
    "at": [
     66,
@@ -7385,7 +7421,7 @@ var e=`{
       {
        "kind": "say",
        "who": "zdzichu",
-       "text": "Upiory. Dużo krzyku, mało treści. Strzelać i nie słuchać."
+       "text": "Upiory. Krzyczą okropnie, biją słabo. Strzelać i nie słuchać."
       }
      ]
     },
@@ -7403,7 +7439,7 @@ var e=`{
       {
        "kind": "say",
        "who": "zdzichu",
-       "text": "Topielec przy brzegu. Bielizny dziś nie pierzemy."
+       "text": "Topielec przy brzegu. Prania dziś nie będzie."
       }
      ]
     },
@@ -7421,7 +7457,7 @@ var e=`{
       {
        "kind": "say",
        "who": "bogna",
-       "text": "Znowu wyją. Ten trzeci ma całkiem ładny głos."
+       "text": "Znowu wyją. Ten trzeci nawet ładnie."
       }
      ]
     },
@@ -7435,7 +7471,7 @@ var e=`{
       {
        "kind": "say",
        "who": "wachmistrz",
-       "text": "Koszary stoją. Teraz kuźnia, bo kijem się Wójta nie odwoła."
+       "text": "Koszary stoją. Teraz kuźnia, bo na Wójta kij nie wystarczy."
       },
       {
        "kind": "goal",
@@ -7453,7 +7489,7 @@ var e=`{
       {
        "kind": "say",
        "who": "zdzichu",
-       "text": "Na Kudłacza trzeba prawie trzydziestu ludzi. Zje jednego, a reszta się obrazi. Tak to działa."
+       "text": "Na Kudłacza trzeba blisko trzydziestu ludzi. Mniejszą gromadę po prostu obejdzie i weźmie od tyłu."
       },
       {
        "kind": "goal",
@@ -7507,12 +7543,12 @@ var e=`{
    ],
    "intro": "w-lesie",
    "outro": "skraj",
-   "hint": "Zacznij jak zwykle: drewno, kamień, szkoła, złoto. Zanim zapadnie noc, postaw latarnie. Wójt Kudłacz sam nie przyjdzie."
+   "hint": "Zacznij jak zwykle: drewno, kamień, szkoła, złoto. Zanim zapadnie noc, postaw latarnie. Wójt Kudłacz sam nie przyjdzie, trzeba iść do niego."
   },
   {
    "id": "przecinka",
    "title": "Forty na przecince",
-   "about": "Kozacy biorą was za kolejnych najeźdźców. Zbuduj wieś i wieże, odbij Stary Fort i utrzymaj go, aż ktoś zacznie z wami rozmawiać.",
+   "about": "Kozacy biorą was za kolejnych najeźdźców. Zbuduj wieś i wieże, odbij Stary Fort i utrzymaj go, aż ktoś zechce z wami rozmawiać.",
    "map": "przecinka",
    "at": [
     76,
@@ -7605,7 +7641,7 @@ var e=`{
       {
        "kind": "say",
        "who": "bogna",
-       "text": "Czwarta wieś. Studnię kopię już z zamkniętymi oczami, co widać po studni."
+       "text": "Czwarta wieś. Studnię kopię już z zamkniętymi oczami, co niestety widać po studni."
       }
      ]
     },
@@ -7619,7 +7655,7 @@ var e=`{
       {
        "kind": "say",
        "who": "wachmistrz",
-       "text": "Kozak na koniu jest szybszy od rozkazu. Piki do przodu, wieże przy drodze, a owce pod dach."
+       "text": "Kozak na koniu jest szybszy od rozkazu. Piki do przodu, wieże przy drodze, owce pod dach."
       }
      ]
     },
@@ -7633,7 +7669,7 @@ var e=`{
       {
        "kind": "say",
        "who": "kozak",
-       "text": "Hej, wy na wieżach! Bardzo ładne! Szkoda będzie palić!"
+       "text": "Hej, wy na wieżach! Bardzo ładne! Aż szkoda będzie palić!"
       }
      ]
     },
@@ -7669,7 +7705,7 @@ var e=`{
       {
        "kind": "say",
        "who": "wachmistrz",
-       "text": "Fort nasz! Teraz przyjadą sprawdzić, kto im zabrał ulubiony fort. Rozbijcie obóz w środku."
+       "text": "Fort nasz! Teraz przyjadą go odebrać. Rozbij obóz w środku, na dziedzińcu."
       },
       {
        "kind": "goal",
@@ -7698,7 +7734,7 @@ var e=`{
       {
        "kind": "say",
        "who": "kozak",
-       "text": "Panowie, to może jeszcze raz? Koń mi się rozgrzał!"
+       "text": "Panowie, to może jeszcze raz? Koń dopiero się rozgrzał!"
       }
      ]
     }
@@ -7710,7 +7746,7 @@ var e=`{
   {
    "id": "dzieci-marszalka",
    "title": "Dzieci marszałka",
-   "about": "Marszałek Kulbaka stracił w lesie Hankę i Petra. Wybierz łowcę, przygotuj wyprawę i znajdź chatkę na kurzej nodze.",
+   "about": "Marszałkowi Kulbace zaginęły w lesie dzieci, Hanka i Petro. Wybierz łowcę, przygotuj wyprawę i znajdź chatkę na kurzej nodze.",
    "map": "bor-wiedzmy",
    "at": [
     66,
@@ -7812,7 +7848,7 @@ var e=`{
       {
        "kind": "say",
        "who": "zdzichu",
-       "text": "Dobry wybór. Kunegunda jest lepsza, ale ja mam bliżej."
+       "text": "Dobrze. Kunegunda jest lepsza, ale ja mam bliżej."
       }
      ]
     },
@@ -7830,7 +7866,7 @@ var e=`{
       {
        "kind": "say",
        "who": "kunegunda",
-       "text": "Dobry wybór. Zdzichu się obraził, więc będzie szybciej."
+       "text": "Rozsądnie. Zdzichu się obraził, więc przynajmniej będzie cicho."
       }
      ]
     },
@@ -7844,7 +7880,7 @@ var e=`{
       {
        "kind": "say",
        "who": "kozak",
-       "text": "Marszałek przysłał trzech jeźdźców do pomocy. Jedzą za sześciu, ale za to głośno."
+       "text": "Marszałek przysłał trzech jeźdźców. Jedzą za sześciu, ale w siodle też są za sześciu."
       },
       {
        "kind": "soldiers",
@@ -7867,7 +7903,7 @@ var e=`{
       {
        "kind": "say",
        "who": "bogna",
-       "text": "Coś chodzi za płotem i nuci kołysankę. Zamknijcie okiennice."
+       "text": "Coś chodzi za płotem i nuci kołysankę. Zamknijcie okiennice. Proszę."
       }
      ]
     },
@@ -7881,7 +7917,7 @@ var e=`{
       {
        "kind": "say",
        "who": "kozak",
-       "text": "Ostatni raz widziano je przy drodze na wschód. Bryczka powinna tam stać."
+       "text": "Ostatni raz widziano je przy drodze na wschód. Bryczka powinna tam jeszcze stać."
       },
       {
        "kind": "goal",
@@ -7943,7 +7979,7 @@ var e=`{
   {
    "id": "powrot",
    "title": "Powrót",
-   "about": "Z Kozakami Kulbaki odbijasz oba miasta. Rzeka wylewa i dzieli wroga, więc bij go po kawałku.",
+   "about": "Razem z Kozakami Kulbaki odbijasz oba miasta. Rzeka wezbrała i rozdzieliła wroga, więc bij go po kawałku.",
    "map": "powrot",
    "at": [
     46,
@@ -8042,7 +8078,7 @@ var e=`{
       {
        "kind": "say",
        "who": "bogna",
-       "text": "Rzeka znowu wylała i tym razem jest po naszej stronie. To znaczy woda jest po ich stronie. No, budujcie!"
+       "text": "Rzeka wezbrała, przez most nikt nie przejdzie. Pierwszy raz w tej wojnie woda stoi po naszej stronie. Budujcie, póki nie opadnie!"
       }
      ]
     },
@@ -8056,7 +8092,7 @@ var e=`{
       {
        "kind": "say",
        "who": "kulbaka",
-       "text": "Pachnie sianem! Moi już jadą."
+       "text": "Czuję siano! Moi już jadą!"
       },
       {
        "kind": "soldiers",
@@ -8080,7 +8116,7 @@ var e=`{
       {
        "kind": "say",
        "who": "wachmistrz",
-       "text": "Najpierw Miodowiec, jest bliżej. Brama od południa, za nią ratusz."
+       "text": "Najpierw Miodowiec, jest bliżej. Brama od południa, a za nią ratusz."
       },
       {
        "kind": "goal",
@@ -8140,7 +8176,7 @@ var e=`{
       {
        "kind": "say",
        "who": "wachmistrz",
-       "text": "Nordowie idą na naszą wieś! Zostaw kogoś przy moście, odpocznijcie i najedzcie się, zanim pójdziesz na Kłosów."
+       "text": "Nordowie idą na naszą wieś! Zostaw kogoś przy moście. Niech wojsko odpocznie i zje, zanim ruszy na Kłosów."
       }
      ]
     },
@@ -8159,19 +8195,19 @@ var e=`{
       {
        "kind": "say",
        "who": "kulbaka",
-       "text": "Rzeka wzięła most, a ich oddział stoi na brzegu i macha toporami. Pomachajmy im i jedźmy na Kłosów."
+       "text": "Rzeka znowu wezbrała. Ich oddział stoi na drugim brzegu i wygraża toporami. Pomachajmy im i jedźmy na Kłosów!"
       }
      ]
     }
    ],
    "intro": "na-zachod",
    "outro": "swiatla-k",
-   "hint": "Przez pierwszy kwadrans rzeka broni wsi za ciebie. Stadnina potrzebuje czwartego poziomu wsi: kopalni żelaza i kuźni."
+   "hint": "Przez pierwszy kwadrans rzeka broni wsi za ciebie. Stadnina wymaga czwartego poziomu wsi, czyli kopalni żelaza i kuźni."
   },
   {
    "id": "bitwa-o-liye",
    "title": "Bitwa o Liyę",
-   "about": "Ostatnia bitwa z Nordami. Zbierz największą armię w tej wojnie i odbij stolicę, zanim zima zrobi to za was.",
+   "about": "Ostatnia bitwa z Nordami. Zbierz największą armię w tej wojnie i odbij stolicę, zanim zrobi to zima.",
    "map": "stolica-zima",
    "at": [
     50,
@@ -8253,7 +8289,7 @@ var e=`{
       {
        "kind": "say",
        "who": "kulbaka",
-       "text": "Sześciu na początek. Reszta karmi konie i kłóci się o to, kto pierwszy wejdzie do zamku."
+       "text": "Sześciu na początek. Reszta karmi konie i kłóci się, kto pierwszy wjedzie do zamku."
       },
       {
        "kind": "soldiers",
@@ -8277,7 +8313,7 @@ var e=`{
       {
        "kind": "say",
        "who": "wdowa",
-       "text": "W mieście wiedzą, że wróciliście. W nocy wynieśliśmy Nordom trochę broni. Mieli za dużo."
+       "text": "W mieście już wiedzą, że wróciliście. W nocy wynieśliśmy Nordom trochę broni. Mieli za dużo."
       },
       {
        "kind": "gift",
@@ -8321,7 +8357,7 @@ var e=`{
       {
        "kind": "say",
        "who": "wachmistrz",
-       "text": "Czterdziestu. Tylu nas wtedy uciekało. Teraz idziemy w drugą stronę: najpierw ratusz!"
+       "text": "Czterdziestu. Tylu nas wtedy wyszło z miasta. Teraz idziemy w drugą stronę. Najpierw ratusz!"
       },
       {
        "kind": "goal",
@@ -8388,7 +8424,7 @@ var e=`{
       {
        "kind": "say",
        "who": "wachmistrz",
-       "text": "Idą zza murów! Niech wieś zamknie drzwi, a my idziemy do zamku!"
+       "text": "Wychodzą zza murów! Niech wieś zarygluje drzwi, a my do zamku!"
       }
      ]
     }
@@ -8400,7 +8436,7 @@ var e=`{
   {
    "id": "miasto-pod-sniegiem",
    "title": "Miasto pod śniegiem",
-   "about": "Stolica jest wasza, ale nie ma czym palić i co jeść. Zbuduj wieś, która ją wykarmi, i sprawdź, kto nocą puka do bram.",
+   "about": "Stolica jest wasza, ale nie ma czym palić ani co jeść. Zbuduj wieś, która ją wykarmi, i sprawdź, kto nocą puka do bram.",
    "map": "stolica-snieg",
    "at": [
     46,
@@ -8455,7 +8491,7 @@ var e=`{
     },
     {
      "id": "kaplica",
-     "text": "Postaw kaplicę, polegli jej unikają",
+     "text": "Postaw kaplicę, bo polegli jej unikają",
      "when": {
       "kind": "build",
       "building": "chapel",
@@ -8495,7 +8531,7 @@ var e=`{
       {
        "kind": "say",
        "who": "bogna",
-       "text": "Drwali dwóch, a najlepiej trzech. Myśliwy po futra, garbarz do szycia. Kto marznie, ten nie nosi chleba."
+       "text": "Dwie leśniczówki, a najlepiej trzy. Do tego myśliwy po futra i garbarz do szycia. Kto marznie, ten nie nosi chleba."
       }
      ]
     },
@@ -8527,7 +8563,7 @@ var e=`{
       {
        "kind": "say",
        "who": "wdowa",
-       "text": "W mieście znowu się dymi z kominów! Pierwszy raz od dawna to dobra wiadomość."
+       "text": "W mieście znowu dymi z kominów. Z kominów! Już zapomniałam, że dym może cieszyć."
       },
       {
        "kind": "gift",
@@ -8552,7 +8588,7 @@ var e=`{
       {
        "kind": "say",
        "who": "wachmistrz",
-       "text": "Idą powoli, ale nie przestają. Pilnujcie dróg i nie wychodźcie po jednym."
+       "text": "Idą powoli, ale nie przystają. Pilnujcie dróg i nie wychodźcie w pojedynkę."
       }
      ]
     },
@@ -8587,7 +8623,7 @@ var e=`{
       {
        "kind": "say",
        "who": "bogna",
-       "text": "Jeden miał na sobie mój szalik. Oddałam mu drugi do kompletu."
+       "text": "Jeden miał na szyi mój szalik. Sama go robiłam. Na zimę."
       }
      ]
     },
@@ -8616,12 +8652,12 @@ var e=`{
    ],
    "intro": "bialy-ranek",
    "outro": "po-pannie",
-   "hint": "Zimą ludzie marzną i pracują wolniej. Postaw myśliwego i garbarnię wcześniej niż zwykle, bo z futer powstają kożuchy."
+   "hint": "Zimą ludzie marzną i pracują wolniej. Postaw myśliwego i garbarnię wcześniej niż zwykle, bo z futer szyje się kożuchy."
   },
   {
    "id": "wspolny-ogien",
    "title": "Wspólny ogień",
-   "about": "Nordowie mówią, przed czym uciekali. Zbuduj wieś na rozstajach, znajdź ich obóz i przetrwajcie noc przy jednym ogniu.",
+   "about": "Nordowie w końcu mówią, przed czym uciekali. Zbuduj wieś na rozstajach, znajdź ich obóz i przetrwajcie noc przy jednym ogniu.",
    "map": "wspolny-ogien",
    "at": [
     57,
@@ -8703,7 +8739,7 @@ var e=`{
       {
        "kind": "say",
        "who": "bogna",
-       "text": "Trzy obozy i każdy uważa, że to on gości pozostałe dwa. Gotuję dla wszystkich. Tylko pamiętajcie: do dużego ognia przyjdą też ci, których nikt nie zapraszał."
+       "text": "Trzy obozy i w każdym mówią, że to oni są u siebie. Gotuję dla wszystkich. Tylko pamiętajcie: do dużego ognia przyjdą też ci, których nikt nie zapraszał."
       }
      ]
     },
@@ -8717,7 +8753,7 @@ var e=`{
       {
        "kind": "say",
        "who": "kulbaka",
-       "text": "Przysyłam czterech na znak dobrej woli. Dobrą wolę proszę karmić dwa razy dziennie."
+       "text": "Przysyłam czterech ludzi na znak dobrej woli. Dobrą wolę proszę karmić dwa razy dziennie."
       },
       {
        "kind": "soldiers",
@@ -8741,7 +8777,7 @@ var e=`{
       {
        "kind": "say",
        "who": "wachmistrz",
-       "text": "Wstają na polu bitwy. I nasi, i ich. Teraz już wszyscy po jednej stronie."
+       "text": "Wstają na polu bitwy. I nasi, i tamci. Teraz idą ramię w ramię."
       }
      ]
     },
@@ -8833,7 +8869,7 @@ var e=`{
       {
        "kind": "say",
        "who": "kapitan",
-       "text": "To jest ta noc. Trzymajcie się blisko i nie oddawajcie nikomu miejsca przy ogniu."
+       "text": "To jest ta noc. Trzymajcie się blisko siebie i nikomu nie oddawajcie miejsca przy ogniu."
       }
      ]
     },
@@ -8853,19 +8889,19 @@ var e=`{
       {
        "kind": "say",
        "who": "kulbaka",
-       "text": "Z lasu też idą! Moi konni jeszcze nigdy nie byli tak trzeźwi."
+       "text": "Z lasu też idą! Moi jeszcze nigdy nie byli tak trzeźwi!"
       }
      ]
     }
    ],
    "intro": "dwie-prawdy",
    "outro": "gaszenie",
-   "hint": "Ogień grzeje ludzi, ale przyciąga poległych. Pal z dala od wsi, zabierz prowiant i kożuchy, a w zamieci schowaj wojsko w namiotach."
+   "hint": "Ogień grzeje ludzi, ale przyciąga poległych. Rozbij obóz z dala od wsi, zabierz prowiant i kożuchy, a w zamieci schowaj wojsko w namiotach."
   },
   {
    "id": "dluga-kolumna",
    "title": "Długa kolumna",
-   "about": "Cały kraj jedzie na wschód. Przygotuj zapasy i poprowadź wojsko od ogniska do ogniska, żeby wozy miały za kim iść.",
+   "about": "Cały kraj jedzie na wschód. Zbierz zapasy i prowadź wojsko od ogniska do ogniska, żeby wozy miały za kim iść.",
    "map": "dluga-kolumna",
    "at": [
     61,
@@ -8959,7 +8995,7 @@ var e=`{
       {
        "kind": "say",
        "who": "bogna",
-       "text": "Najpierw chleb i kiełbasa na drogę. Potem wojsko. Potem płaczemy. W tej kolejności."
+       "text": "Najpierw chleb i kiełbasa na drogę. Potem wojsko. Popłaczemy, jak będzie czas."
       }
      ]
     },
@@ -8977,7 +9013,7 @@ var e=`{
       {
        "kind": "say",
        "who": "wachmistrz",
-       "text": "Idą za nami od Liyi. Nie są szybcy, tylko cierpliwi."
+       "text": "Idą za nami od samej Liyi. Nie są szybcy, tylko cierpliwi."
       }
      ]
     },
@@ -9065,7 +9101,7 @@ var e=`{
       {
        "kind": "say",
        "who": "warcislaw",
-       "text": "Trzysta wozów za nami. Została jeszcze dzwonnica i najgorszy zakręt."
+       "text": "Trzysta wozów przeszło. Została dzwonnica i najgorszy zakręt."
       },
       {
        "kind": "soldiers",
@@ -9110,7 +9146,7 @@ var e=`{
    ],
    "intro": "caly-kraj",
    "outro": "za-zakretem",
-   "hint": "W zamieci gasną ogniska, a wojsko grzeje się tylko w namiotach. Na każdym postoju rozbij obóz, ale postaw straż, bo ogień przyciąga poległych."
+   "hint": "W zamieci gasną ogniska i wojsko grzeje się tylko w namiotach. Na każdym postoju rozbij obóz i wystaw straż, bo ogień przyciąga poległych."
   },
   {
    "id": "ostatni-fort",
@@ -9196,7 +9232,7 @@ var e=`{
       {
        "kind": "say",
        "who": "bogna",
-       "text": "To ostatnia wieś, którą stawiam po tej stronie lasu. Studnia będzie więc byle jaka."
+       "text": "To ostatnia wieś, którą stawiam po tej stronie lasu. Studnię i tak wykopię porządnie. Może ktoś kiedyś wróci."
       }
      ]
     },
@@ -9210,7 +9246,7 @@ var e=`{
       {
        "kind": "say",
        "who": "kapitan",
-       "text": "Moi ludzie umieją dwie rzeczy: toporem i w mróz. Obie się przydadzą."
+       "text": "Moi ludzie umieją dwie rzeczy: rąbać i marznąć. Obie się przydadzą."
       },
       {
        "kind": "soldiers",
@@ -9234,7 +9270,7 @@ var e=`{
       {
        "kind": "say",
        "who": "kulbaka",
-       "text": "Ładne wieże. Wreszcie nikt mi ich nie każe zdobywać."
+       "text": "Ładne wieże. Dobrze raz stać po tej stronie."
       },
       {
        "kind": "soldiers",
@@ -9275,7 +9311,7 @@ var e=`{
       {
        "kind": "say",
        "who": "wachmistrz",
-       "text": "Coraz więcej. I coraz więcej znajomych."
+       "text": "Coraz ich więcej. I coraz więcej znajomych twarzy."
       }
      ]
     },
@@ -9289,7 +9325,7 @@ var e=`{
       {
        "kind": "say",
        "who": "wachmistrz",
-       "text": "Do fortu! Ostatnie sto wozów wjeżdża na przecinkę."
+       "text": "Do fortu! Ostatnie sto wozów wjeżdża na przecinkę!"
       },
       {
        "kind": "goal",
@@ -9342,7 +9378,7 @@ var e=`{
       {
        "kind": "say",
        "who": "kulbaka",
-       "text": "Pięćdziesiąt wozów! Trzymać! Kto ucieknie, ten zmywa!"
+       "text": "Jeszcze pięćdziesiąt wozów! Trzymać! Kto ucieknie, ten do wiosny myje garnki!"
       }
      ]
     },
@@ -9367,7 +9403,7 @@ var e=`{
       {
        "kind": "say",
        "who": "kapitan",
-       "text": "Widzę ostatni wóz. Ma krzywe koło. Oczywiście, że ma krzywe koło."
+       "text": "Widzę ostatni wóz! Ma krzywe koło. No oczywiście, że ma krzywe koło…"
       }
      ]
     },
@@ -9390,12 +9426,12 @@ var e=`{
    ],
    "intro": "na-przecince",
    "outro": "ogien-w-oddali",
-   "hint": "Kamień idzie na wieże, więc postaw dwa kamieniołomy. W forcie rozbij obóz: w zamieci grzeją tylko namioty i kożuchy, a prowiantu nikt wtedy nie dowiezie."
+   "hint": "Wieże zjadają dużo kamienia, więc postaw dwa kamieniołomy. W forcie rozbij obóz: w zamieci grzeją tylko namioty i kożuchy, a prowiantu nikt wtedy nie dowiezie."
   },
   {
    "id": "zielony-step",
    "title": "Zielony step",
-   "about": "Śnieg został za plecami. Trawa jest po pas i świeci słońce, a z ostatniej wsi nie trzeba uciekać.",
+   "about": "Śnieg został za plecami. Trawa jest po pas, świeci słońce, a z tej wsi nikt już nie musi uciekać.",
    "map": "zielony-step",
    "at": [
     88,
@@ -9490,7 +9526,7 @@ var e=`{
       {
        "kind": "say",
        "who": "bogna",
-       "text": "Siódma wieś. Tym razem kopię studnię porządnie, bo zostajemy."
+       "text": "Siódma wieś. Studnię kopię najgłębszą ze wszystkich, bo zostajemy."
       }
      ]
     },
@@ -9504,7 +9540,7 @@ var e=`{
       {
        "kind": "say",
        "who": "kulbaka",
-       "text": "Brat jednak się zgodził. Oddaje wam step od kurhanu po pustynię. Pustyni nie chciał nikt."
+       "text": "Brat jednak się zgodził. Oddaje wam step od kurhanu aż po pustynię. O pustynię nikt się nie kłócił."
       },
       {
        "kind": "gift",
@@ -9558,7 +9594,7 @@ var e=`{
       {
        "kind": "say",
        "who": "hanka",
-       "text": "Tata mówi, że za kurhanem kończy się trawa. Pokażesz?"
+       "text": "Tata mówi, że za kurhanem kończy się trawa. Pokażesz mi?"
       },
       {
        "kind": "goal",
@@ -9573,7 +9609,7 @@ var e=`{
    ],
    "intro": "trawa",
    "outro": "na-horyzoncie",
-   "hint": "Nikt tu nie napada. Zbuduj wieś tak, jak zawsze miała wyglądać."
+   "hint": "Nikt tu nie napada. Zbuduj wieś taką, w jakiej chcesz zostać."
   }
  ],
  "scenes": [
@@ -9590,14 +9626,14 @@ var e=`{
      ],
      "actors": [],
      "who": null,
-     "text": "Liya. Od zachodu góry, od wschodu las, do którego lepiej nie wchodzić, a na północy morze i stolica."
+     "text": "Liya. Od zachodu góry, od wschodu las, przez który chodzi się za dnia i gromadą, a na północy morze i stolica."
     },
     {
      "backdrop": "coast",
      "light": "day",
      "actors": [],
      "who": null,
-     "text": "Stolica Liya od stu lat nie zamykała portu. Pilnowały go smoki. Jadły ryby, grzały nabrzeże i pozwalały dzieciom siadać na ogonach.",
+     "text": "Stolica od stu lat nie zamykała portu. Strzegły go smoki. Grzały nabrzeże, jadły śledzie i pozwalały dzieciom siadać sobie na ogonach.",
      "camera": "right"
     },
     {
@@ -9616,7 +9652,7 @@ var e=`{
       }
      ],
      "who": null,
-     "text": "Tego wieczoru z morza przyszła mgła, a z mgły długie łodzie. Nordowie zaśpiewali coś cicho i smoki przestały oddychać.",
+     "text": "Tego wieczoru z morza przyszła mgła, a z mgły długie łodzie. Ktoś na nich śpiewał, cicho i bardzo długo. Gdy skończył, smoki już nie oddychały.",
      "weather": "fog"
     },
     {
@@ -9624,7 +9660,7 @@ var e=`{
      "light": "night",
      "actors": [],
      "who": null,
-     "text": "Port zrobił się zimny. Potem zrobiło się jasno, bo płonęło miasto.",
+     "text": "Najpierw w porcie zrobiło się zimno. Potem jasno, bo zapłonęło miasto.",
      "sound": "alarm",
      "weather": "embers"
     },
@@ -9643,7 +9679,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "Wstawać! Nordowie są na rynku. Pies już wstał, pies ma rozum.",
+     "text": "Wstawać! Nordowie są na rynku! Pies szczeka od godziny, a ja, stary dureń, kazałem mu być cicho.",
      "weather": "embers"
     },
     {
@@ -9665,7 +9701,7 @@ var e=`{
       }
      ],
      "who": "corka-krola",
-     "text": "A mój ojciec, król?",
+     "text": "Co z królem? Co z moim ojcem?",
      "only": {
       "birth": "royal",
       "sex": "woman"
@@ -9691,7 +9727,7 @@ var e=`{
       }
      ],
      "who": "syn-krola",
-     "text": "A mój ojciec, król?",
+     "text": "Co z królem? Co z moim ojcem?",
      "only": {
       "birth": "royal",
       "sex": "man"
@@ -9717,7 +9753,7 @@ var e=`{
       }
      ],
      "who": "corka-kupca",
-     "text": "A składy mojego ojca?",
+     "text": "A ojciec? Został przy składach?",
      "only": {
       "birth": "merchant",
       "sex": "woman"
@@ -9743,7 +9779,7 @@ var e=`{
       }
      ],
      "who": "syn-kupca",
-     "text": "A składy mojego ojca?",
+     "text": "A ojciec? Został przy składach?",
      "only": {
       "birth": "merchant",
       "sex": "man"
@@ -9764,7 +9800,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "Zamek trzyma się jeszcze jedną wieżą. Kazał ratować ludzi, nie wieżę.",
+     "text": "Król trzyma ostatnią wieżę. Powiedział: mury odbudujemy, ludzi nie. I kazał cię stąd zabrać, choćby siłą.",
      "only": {
       "birth": "royal"
      },
@@ -9784,7 +9820,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "Składy się palą. Ojciec kazał ratować ludzi, nie sukno. Pierwszy raz tak powiedział.",
+     "text": "Składy się palą. Ojciec wynosi ludzi, nie sukno. Pierwszy raz widziałem, żeby nie liczył strat.",
      "only": {
       "birth": "merchant"
      },
@@ -9795,7 +9831,7 @@ var e=`{
      "light": "night",
      "actors": [],
      "who": null,
-     "text": "Trzeba zebrać ludzi na rynku i przebić się do Bramy Południowej.",
+     "text": "Zbierz ludzi na rynku i wyprowadź ich Bramą Południową, zanim Nordowie ją zamkną.",
      "place": "rynek"
     }
    ]
@@ -9818,7 +9854,7 @@ var e=`{
       }
      ],
      "who": null,
-     "text": "Na nabrzeżu leży smok. Pies kładzie się obok i nie chce wstać.",
+     "text": "Na nabrzeżu leży smok. Pies kładzie się przy nim i nie chce wstać.",
      "weather": "embers"
     },
     {
@@ -9835,7 +9871,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "To Bursztyn. Jak byłem mały, dmuchał mi na zmarznięte ręce. Chodźmy, bo zaraz się rozkleję, a mam na sobie zbroję.",
+     "text": "To Bursztyn. Jak byłem mały, chuchał mi na zmarznięte ręce… Chodźmy. Proszę. Póki jeszcze umiem wydawać rozkazy.",
      "weather": "embers"
     }
    ]
@@ -9875,7 +9911,7 @@ var e=`{
       }
      ],
      "who": "kapitan",
-     "text": "Niech idą. Patrz raczej na północ. I powiedz ludziom, żeby rozpalili większe ogniska.",
+     "text": "Niech idą. Ty patrz na morze. I każ rozpalić ogniska. Wszystkie, jakie się da.",
      "weather": "embers"
     },
     {
@@ -9894,7 +9930,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "Wyszliśmy. Za nami miasto, przed nami góry. A w środku ja, bez śniadania."
+     "text": "Wyszliśmy. Miasto za nami, góry przed nami. Policzę ludzi, jak mi się przestaną trząść ręce."
     }
    ]
   },
@@ -9943,7 +9979,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "Mało. Ale jemy za wielu."
+     "text": "Mniej, niż wyszło. Ale głodni za wszystkich."
     },
     {
      "backdrop": "village",
@@ -9964,14 +10000,14 @@ var e=`{
       }
      ],
      "who": "warcislaw",
-     "text": "Dalej nie pójdziecie. W przejściu przez las siedzi coś dużego. Poszło tam trzech moich zięciów i nie wrócił żaden. Dwóch mi szkoda."
+     "text": "Dalej nie pójdziecie. W przejściu przez las siedzi coś wielkiego. Poszło tam trzech moich zięciów i żaden nie wrócił. Dwóch mi żal."
     },
     {
      "backdrop": "map",
      "light": "day",
      "actors": [],
      "who": "bogna",
-     "text": "To budujcie się u nas. Tylko pilnujcie przełęczy, bo Nordowie wejdą tamtędy.",
+     "text": "To zostańcie i budujcie się u nas. Dach się znajdzie, jak go sobie postawicie. Tylko pilnujcie przełęczy, bo Nordowie wejdą tamtędy.",
      "place": "przelecz"
     }
    ]
@@ -9995,7 +10031,7 @@ var e=`{
       }
      ],
      "who": "bogna",
-     "text": "Znowu przyszli ludzie ze stolicy. Mówią, że Nordowie wożą drewno. Same drewno. Złota nawet nie liczą.",
+     "text": "Przyszli następni ze stolicy. Mówią dziwną rzecz: Nordowie wywożą z miasta drewno. Samo drewno. Złota nawet nie ruszyli.",
      "weather": "rain"
     },
     {
@@ -10013,7 +10049,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "Kto napada na bogate miasto i kradnie opał?",
+     "text": "Kto zdobywa najbogatsze miasto w kraju i kradnie z niego opał?",
      "weather": "rain"
     }
    ]
@@ -10072,7 +10108,7 @@ var e=`{
       }
      ],
      "who": "zdzichu",
-     "text": "Czyli najedzony. Sześć monet i coś ciepłego. Ostatnio wszędzie zrobiło się jakoś chłodno."
+     "text": "Czyli najedzony. Biorę sześć monet i miskę czegoś gorącego. Dziwnie zimne mamy to lato."
     },
     {
      "backdrop": "wilds",
@@ -10084,7 +10120,7 @@ var e=`{
       }
      ],
      "who": null,
-     "text": "Wiedźmoniuch Zdzichu poszedł przodem. Za nim cała wieś zaczęła pakować wozy.",
+     "text": "Wiedźmoniuch Zdzichu poszedł przodem oglądać ślady. Za jego plecami cała wieś pakowała wozy.",
      "sound": "win",
      "weather": "fog"
     }
@@ -10099,7 +10135,7 @@ var e=`{
      "light": "day",
      "actors": [],
      "who": null,
-     "text": "Za przełęczą zaczyna się las. Droga w głąb kraju prowadzi przez sam środek.",
+     "text": "Za przełęczą zaczyna się las. Jedyna droga w głąb kraju prowadzi przez sam środek.",
      "at": [
       26,
       68
@@ -10121,7 +10157,7 @@ var e=`{
       }
      ],
      "who": "zdzichu",
-     "text": "Mruczy. To dobrze. Gorzej, jak przestaje.",
+     "text": "Słyszycie? Mruczy. To dobrze. Gorzej, kiedy przestaje.",
      "weather": "fog"
     },
     {
@@ -10139,7 +10175,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "A co robi, jak przestaje?",
+     "text": "A co robi, kiedy przestaje?",
      "weather": "fog"
     },
     {
@@ -10157,7 +10193,7 @@ var e=`{
       }
      ],
      "who": "zdzichu",
-     "text": "Je. Trzymaj wojsko za mną. Zwykły miecz go tylko połaskocze, a on nie lubi łaskotek.",
+     "text": "Słucha. Trzymajcie się za mną. Zwykłe żelazo ledwie go drapie, ale kilkunastu ludzi potrafi go zająć. Resztę zrobię ja.",
      "weather": "fog",
      "camera": "near"
     }
@@ -10182,7 +10218,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "I po wszystkim? Sześć monet za tyle?"
+     "text": "I już? Sześć monet za jedno machnięcie?"
     },
     {
      "backdrop": "forest",
@@ -10199,7 +10235,7 @@ var e=`{
       }
      ],
      "who": "zdzichu",
-     "text": "Jedna za machanie. Pięć za wiedzę, gdzie machnąć."
+     "text": "Jedna za machnięcie. Pięć za wiedzę, gdzie machnąć."
     },
     {
      "backdrop": "forest",
@@ -10217,7 +10253,7 @@ var e=`{
       }
      ],
      "who": "bogna",
-     "text": "Wozy, ruszać! Kto zobaczy coś obrzydliwego, niech nie pokazuje dzieciom."
+     "text": "Wozy, ruszać! Dzieciom zasłonić oczy! Warcisław, tobie też, widzę, że zaglądasz."
     }
    ]
   },
@@ -10257,7 +10293,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "Jest. Myśli, że was potwór zjadł."
+     "text": "Jest. Opłakuje was od wiosny. To znaczy, dwóch z was."
     },
     {
      "backdrop": "forest",
@@ -10274,7 +10310,7 @@ var e=`{
       }
      ],
      "who": "ziec",
-     "text": "I niech tak zostanie. Damy trzy włócznie i chleb, tylko nas tu nie było."
+     "text": "Których dwóch? Nie, nie mówcie. Bierzcie trzy włócznie i chleb, a nas tu nigdy nie było."
     }
    ]
   },
@@ -10287,7 +10323,7 @@ var e=`{
      "light": "day",
      "actors": [],
      "who": null,
-     "text": "Za lasem leżą łąki, młyny i Kłosów, pierwsze z dwóch wielkich miast. Nordowie też umieją czytać mapy.",
+     "text": "Za lasem leżą łąki, młyny i Kłosów, pierwsze z dwóch wielkich miast. Droga jest równa i szeroka. Dla Nordów też.",
      "at": [
       33,
       88
@@ -10304,7 +10340,7 @@ var e=`{
      "light": "day",
      "actors": [],
      "who": null,
-     "text": "Kłosów karmi pół kraju. Drugie pół karmi Miodowiec, ale głównie słodkim.",
+     "text": "Kłosów mełł mąkę dla połowy kraju i przez sto lat nie miał wroga większego od myszy.",
      "at": [
       33,
       88
@@ -10330,7 +10366,7 @@ var e=`{
       }
      ],
      "who": "rajca",
-     "text": "Uchodźcy? Znowu? A wszyscy mają zaświadczenie, że uciekają?"
+     "text": "Uchodźcy? A papiery jakie macie? Cokolwiek z pieczęcią."
     },
     {
      "backdrop": "village",
@@ -10351,14 +10387,14 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "Zaświadczenie idzie za nami. Ma topory i długie łodzie."
+     "text": "Nasza pieczęć idzie za nami. Ma topory i długie łodzie."
     },
     {
      "backdrop": "map",
      "light": "day",
      "actors": [],
      "who": "rajczyni",
-     "text": "Rozbili obóz na wschodzie. Póki stoi, nie zaśniemy.",
+     "text": "Gościwit, wpuśćże ludzi! Nordowie rozbili obóz na wschodzie. Póki tam stoją, miasto nie zaśnie.",
      "place": "pod-obozem"
     }
    ]
@@ -10407,7 +10443,7 @@ var e=`{
       }
      ],
      "who": "rajczyni",
-     "text": "Przejdą. Z naszą mąką, naszym dachem i twoją czapką."
+     "text": "Przejdą, owszem. Z naszą mąką, naszym dachem i twoją czapką."
     },
     {
      "backdrop": "room",
@@ -10428,7 +10464,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "Decyzja należy do ciebie.",
+     "text": "Całe miasto patrzy na ciebie. Co robimy?",
      "choices": [
       {
        "text": "Klucze zostają u nas",
@@ -10467,7 +10503,7 @@ var e=`{
       }
      ],
      "who": "rajczyni",
-     "text": "Słusznie. Klucze i tak są pod kapustą, a kapusty nikomu nie oddam."
+     "text": "I słusznie. Klucze leżą w beczce z kapustą, a kapusty nie oddałam jeszcze nikomu."
     }
    ]
   },
@@ -10494,7 +10530,7 @@ var e=`{
       }
      ],
      "who": "rajca",
-     "text": "Do tej z ogórkami? Tam się drzwi same zatrzaskują. A, rozumiem. Dobre!"
+     "text": "Do tej z ogórkami? Przecież tam drzwi same się zatrza… A! Rozumiem! O, to mi się podoba!"
     }
    ]
   },
@@ -10521,14 +10557,14 @@ var e=`{
       }
      ],
      "who": "rajca",
-     "text": "Wygraliśmy! Ogłaszam święto!"
+     "text": "Wygraliśmy! Ogłaszam święto! Trzy dni!"
     },
     {
      "backdrop": "world",
      "light": "dusk",
      "actors": [],
      "who": null,
-     "text": "Święto trwało do kolacji. Od północy szła druga armia Nordów, trzy razy większa.",
+     "text": "Święto trwało do kolacji. Od północy szła druga armia Nordów, trzy razy większa od pierwszej.",
      "at": [
       42,
       45
@@ -10553,7 +10589,7 @@ var e=`{
       }
      ],
      "who": "rajczyni",
-     "text": "Pakujemy mąkę i ludzi. W tej kolejności, bo ludzie sami chodzą.",
+     "text": "Ładować mąkę, a potem ludzi. Ludzie umieją chodzić, mąka nie.",
      "weather": "embers"
     }
    ]
@@ -10578,7 +10614,7 @@ var e=`{
       }
      ],
      "who": "bartnik",
-     "text": "Pszczoły odleciały wczoraj. Na wschód. Pszczoły się nie mylą.",
+     "text": "Pszczoły odleciały wczoraj. Rój za rojem, wszystkie na wschód. One się nie mylą.",
      "weather": "rain"
     },
     {
@@ -10614,7 +10650,7 @@ var e=`{
       }
      ],
      "who": "bartnik",
-     "text": "No właśnie. To pomyśl, co musi iść z zachodu.",
+     "text": "Właśnie. To pomyślcie, co musi iść z zachodu, skoro wolały las.",
      "weather": "rain",
      "camera": "near"
     },
@@ -10623,7 +10659,7 @@ var e=`{
      "light": "dusk",
      "actors": [],
      "who": null,
-     "text": "Trzymaj bramę, aż wozy opuszczą miasto. Potem sam ruszaj na wschód.",
+     "text": "Trzymaj bramę Miodowca, aż wozy opuszczą miasto. Potem przebij się na wschód.",
      "place": "brama"
     }
    ]
@@ -10637,7 +10673,7 @@ var e=`{
      "light": "night",
      "actors": [],
      "who": null,
-     "text": "Mieszkańcy gasili świece, zanim wyszli. Każdy swoją, jak co wieczór.",
+     "text": "Ludzie gasili świece, zanim zamknęli drzwi. Dom po domu, jak co wieczór.",
      "weather": "rain",
      "camera": "away"
     },
@@ -10656,7 +10692,7 @@ var e=`{
       }
      ],
      "who": "bogna",
-     "text": "Ostatni wóz ruszył. Dziadek z trzeciego domu wrócił po kota. Kot już siedzi w wozie. Czekamy na dziadka.",
+     "text": "Ostatni wóz ruszył. Dziadek z trzeciego domu wrócił po kota, a kot od godziny siedzi na wozie. Poczekamy na dziadka.",
      "weather": "rain"
     }
    ]
@@ -10679,7 +10715,7 @@ var e=`{
       }
      ],
      "who": "nord",
-     "text": "Uciekli do lasu. Tam nikt nie wchodzi. Wygraliśmy?",
+     "text": "Weszli do lasu. Tam nikt nie wchodzi. Czyli wygraliśmy?",
      "weather": "rain"
     },
     {
@@ -10696,7 +10732,7 @@ var e=`{
       }
      ],
      "who": "kapitan",
-     "text": "Połóż rękę na ziemi. Czujesz? Jeszcze ciepła. Mamy mało czasu.",
+     "text": "Połóż rękę na ziemi. Czujesz? Jeszcze ciepła. Nie mamy dużo czasu.",
      "weather": "fog"
     },
     {
@@ -10704,7 +10740,7 @@ var e=`{
      "light": "night",
      "actors": [],
      "who": null,
-     "text": "Za plecami zostały dwa miasta. Przed nami stał las, który nikomu nie zabrania wejść.",
+     "text": "Za plecami zostały dwa miasta bez jednego światła. Z przodu stał Straszny Las i jakby czekał.",
      "at": [
       70,
       88
@@ -10721,7 +10757,7 @@ var e=`{
      "light": "dusk",
      "actors": [],
      "who": null,
-     "text": "Straszny Las. Zakazu wstępu nie ma, bo kto miał go przybić, ten wszedł.",
+     "text": "Straszny Las. Przy drodze stała kiedyś tablica z ostrzeżeniem. Człowiek, który ją przybijał, zrobił o krok za dużo.",
      "at": [
       68,
       82
@@ -10743,7 +10779,7 @@ var e=`{
       }
      ],
      "who": "bogna",
-     "text": "Rozbijamy się na polanie. Ludzie chcą wiedzieć, czy to bezpieczne.",
+     "text": "Stajemy na polanie. Ludzie pytają, czy tu bezpiecznie.",
      "weather": "fog"
     },
     {
@@ -10761,7 +10797,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "Powiedz im, że tak. Potem powiedz, żeby nie wychodzili po zmroku, nie gwizdali i nie liczyli świecących oczu.",
+     "text": "Powiedz, że tak. A potem powiedz, że po zmroku nikt nie wychodzi, nie gwiżdże i nie liczy świecących oczu.",
      "weather": "fog"
     },
     {
@@ -10780,7 +10816,7 @@ var e=`{
       }
      ],
      "who": "zdzichu",
-     "text": "Rządzi tu Wójt Kudłacz. Za dnia śpi, w nocy zbiera podatki. Głównie w łydkach.",
+     "text": "Rządzi tu Wójt Kudłacz. Za dnia śpi, a w nocy zbiera daninę. Zaczyna od łydek.",
      "weather": "fog",
      "camera": "near"
     }
@@ -10795,7 +10831,7 @@ var e=`{
      "light": "night",
      "actors": [],
      "who": null,
-     "text": "O północy ziemia zadrżała. Coś dużego przestąpiło ognisko, przeprosiło i poszło dalej.",
+     "text": "O północy zadrżała ziemia. Coś ogromnego przestąpiło nad ogniskiem, powoli, żeby nikogo nie zbudzić.",
      "weather": "fog",
      "camera": "away"
     },
@@ -10814,7 +10850,7 @@ var e=`{
       }
      ],
      "who": "warcislaw",
-     "text": "To była chałupa. Na nodze. Na jednej.",
+     "text": "To była chałupa. Na kurzej nodze. Na jednej!",
      "weather": "fog"
     },
     {
@@ -10832,7 +10868,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "Zapiszę w raporcie, że wiał wiatr.",
+     "text": "W meldunku napiszę, że wiał wiatr.",
      "weather": "fog"
     }
    ]
@@ -10856,7 +10892,7 @@ var e=`{
       }
      ],
      "who": "zdzichu",
-     "text": "Kadencja Wójta skończona. Las wybierze nowego za jakieś sto lat.",
+     "text": "Po Wójcie. Las wybierze sobie nowego. Za sto lat, może za dwieście.",
      "weather": "fog"
     },
     {
@@ -10874,7 +10910,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "A podatki?",
+     "text": "To daniny już nie będzie?",
      "weather": "fog"
     },
     {
@@ -10892,7 +10928,7 @@ var e=`{
       }
      ],
      "who": "zdzichu",
-     "text": "Podatki zostają. Zawsze zostają.",
+     "text": "Danina zawsze zostaje. Zmienia się tylko ten, co zbiera.",
      "weather": "fog",
      "camera": "near"
     }
@@ -10907,7 +10943,7 @@ var e=`{
      "light": "day",
      "actors": [],
      "who": null,
-     "text": "Drzewa rzedną. Przed wami przecinka, dwa forty i step. A na stepie kurz spod kopyt.",
+     "text": "Drzewa rzedły. Za nimi otworzyła się przecinka, dwa stare forty i step, a na stepie kurz spod kopyt.",
      "at": [
       78,
       72
@@ -10929,7 +10965,7 @@ var e=`{
       }
      ],
      "who": "kozak",
-     "text": "Stać! Kolejni z zachodu? Tamci w hełmach też mówili, że tylko przechodzą!"
+     "text": "Stać! Znowu ktoś z zachodu? Tamci w hełmach też mówili, że tylko przechodzą!"
     }
    ]
   },
@@ -10952,7 +10988,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "My przed nimi uciekamy."
+     "text": "My przed tymi w hełmach uciekamy!"
     },
     {
      "backdrop": "steppe",
@@ -10969,14 +11005,14 @@ var e=`{
       }
      ],
      "who": "kozak",
-     "text": "Każdy tak mówi. Pan marszałek stracił dzieci i cierpliwość. Zostało mu dużo koni."
+     "text": "Każdy tak mówi. Pan marszałek stracił dzieci, a z nimi cierpliwość. Zostały mu konie. Dużo koni."
     },
     {
      "backdrop": "map",
      "light": "day",
      "actors": [],
      "who": null,
-     "text": "Kozacy zajęli Stary Fort i strzelają, zanim zapytają. Zbuduj wieże, uzbrój ludzi i odbij fort, a wtedy zaczną słuchać.",
+     "text": "Kozacy trzymają Stary Fort i strzelają, zanim zapytają. Postaw wieże, uzbrój ludzi i odbij fort. Wtedy będą musieli rozmawiać.",
      "place": "przed-fortem"
     }
    ]
@@ -11001,7 +11037,7 @@ var e=`{
       }
      ],
      "who": null,
-     "text": "Przyjechał sam. Bez szabli, bez straży i bez czapki, a to u Kozaka znaczy najwięcej."
+     "text": "Przyjechał sam. Bez straży, bez szabli i bez czapki, a Kozak zdejmuje czapkę tylko w cerkwi i w nieszczęściu."
     },
     {
      "backdrop": "camp",
@@ -11018,7 +11054,7 @@ var e=`{
       }
      ],
      "who": "kulbaka",
-     "text": "Dość rąbaniny. Dobrze się bijecie jak na ludzi, którzy tylko uciekają."
+     "text": "Dosyć rąbaniny. Bijecie się jak ludzie, którzy nie mają już dokąd uciekać. Znam to."
     },
     {
      "backdrop": "camp",
@@ -11035,7 +11071,7 @@ var e=`{
       }
      ],
      "who": "kulbaka",
-     "text": "Mam pytanie. Nie jako marszałek. Czy ktoś z was widział w lesie dwoje dzieci? Hanka ma dziesięć lat. Petro mówi, że jedenaście.",
+     "text": "Nie pytam jako marszałek. Czy ktoś z was widział w lesie dwoje dzieci? Hanka ma dziesięć lat. Petro osiem, ale mówi, że dziesięć.",
      "camera": "near"
     }
    ]
@@ -11049,7 +11085,7 @@ var e=`{
      "light": "day",
      "actors": [],
      "who": null,
-     "text": "Ślad prowadzi z powrotem do lasu, tam gdzie chata zmienia adres co noc.",
+     "text": "Ślad prowadził z powrotem do lasu, do chaty na kurzej nodze, która co noc stoi gdzie indziej.",
      "at": [
       72,
       95
@@ -11074,7 +11110,7 @@ var e=`{
       }
      ],
      "who": "kulbaka",
-     "text": "Oddam za nie konie, szable i brata. Brat się nie musi zgodzić."
+     "text": "Oddam za nie konie, szable i brata. Brat jeszcze o tym nie wie."
     },
     {
      "backdrop": "camp",
@@ -11095,7 +11131,7 @@ var e=`{
       }
      ],
      "who": "kunegunda",
-     "text": "Wiedźmę bierze się z daleka. Bełt nie wdaje się z nią w rozmowy."
+     "text": "Wiedźmę bierze się z daleka. Kto podejdzie, ten zaczyna jej słuchać."
     },
     {
      "backdrop": "camp",
@@ -11116,7 +11152,7 @@ var e=`{
       }
      ],
      "who": "zdzichu",
-     "text": "Wiedźmę bierze się z bliska. Z daleka ona bierze ciebie. Wybieraj.",
+     "text": "Wiedźmę bierze się z bliska. Z daleka to ona bierze ciebie. Jedno z nas idzie, drugie pilnuje wsi. Wybieraj.",
      "choices": [
       {
        "text": "Idzie Zdzichu z mieczem",
@@ -11149,7 +11185,7 @@ var e=`{
       }
      ],
      "who": "kozak",
-     "text": "Bryczka cała. Koń cały. Na siedzeniu okruszki.",
+     "text": "Bryczka cała, koń cały. A na siedzeniu okruszki.",
      "weather": "fog"
     },
     {
@@ -11167,7 +11203,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "Piernik. Świeży. Kto porywa dzieci i piecze im piernik?",
+     "text": "Piernik. Jeszcze miękki. Kto porywa dzieci i piecze im piernik?",
      "weather": "fog"
     },
     {
@@ -11185,7 +11221,7 @@ var e=`{
       }
      ],
      "who": "kozak",
-     "text": "Ktoś gorszy, niż myśleliśmy. Albo babcia.",
+     "text": "Ktoś, kto chce, żeby przytyły. Szybciej, ludzie. Szybciej!",
      "weather": "fog"
     }
    ]
@@ -11234,7 +11270,7 @@ var e=`{
       }
      ],
      "who": "petro",
-     "text": "A co jest u ojca na obiad?"
+     "text": "A co u ojca na obiad?"
     },
     {
      "backdrop": "wilds",
@@ -11276,7 +11312,7 @@ var e=`{
       }
      ],
      "who": "hanka",
-     "text": "Ciocia robiła pierogi. Trzy rodzaje. Fakt, że chciała nas zjeść w piątek, ale do piątku było naprawdę miło.",
+     "text": "Ciocia lepiła pierogi. Trzy rodzaje! W piątek chciała nas zjeść, to prawda, ale do piątku było naprawdę miło.",
      "camera": "near"
     },
     {
@@ -11284,7 +11320,7 @@ var e=`{
      "light": "dusk",
      "actors": [],
      "who": null,
-     "text": "Odprowadź dzieci bohaterem do placówki Kulbaki.",
+     "text": "Odprowadź dzieci bohaterem do placówki Kulbaki. Ojciec już tam czeka.",
      "place": "placowka"
     }
    ]
@@ -11311,7 +11347,7 @@ var e=`{
       }
      ],
      "who": "kulbaka",
-     "text": "Schudli? Nie. Przytyli! Kto ich tak urządził?"
+     "text": "Schudły? Gdzie tam, przytyły! A ja nie spałem dziewięć nocy!"
     },
     {
      "backdrop": "steppe",
@@ -11328,14 +11364,14 @@ var e=`{
       }
      ],
      "who": "kulbaka",
-     "text": "Mam dług. Kozak długów nie lubi, więc spłaca je od razu, konno i w dużej liczbie."
+     "text": "Mam u was dług. Kozak długu nie nosi, bo koniowi ciężko. Oddaję od razu, konno i w dużej liczbie."
     },
     {
      "backdrop": "world",
      "light": "day",
      "actors": [],
      "who": null,
-     "text": "Dwa miasta czekały. Pierwszy raz od miesięcy droga prowadziła na zachód.",
+     "text": "Po raz pierwszy od ucieczki droga prowadziła na zachód.",
      "at": [
       52,
       98
@@ -11352,7 +11388,7 @@ var e=`{
      "light": "day",
      "actors": [],
      "who": null,
-     "text": "W Miodowcu i Kłosowie nikt nie zapala świateł. Nordowie boją się, że zimno je zobaczy.",
+     "text": "W Miodowcu i Kłosowie okna były ciemne, a ogniska wielkie. Nordowie spalili już płoty, meble i schody.",
      "at": [
       45,
       98
@@ -11373,7 +11409,7 @@ var e=`{
       }
      ],
      "who": "kulbaka",
-     "text": "Moi przyjadą, gdy będziesz mieć dla nich stajnię i siano. Koń to nie piechur, nie zje obietnicy."
+     "text": "Moi przyjadą, gdy będzie dla nich stadnina i siano. Piechur uwierzy w obietnicę, koń nie."
     },
     {
      "backdrop": "steppe",
@@ -11390,7 +11426,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "Czyli najpierw wieś. Znowu. Bogna już mierzy, gdzie stanie studnia."
+     "text": "Czyli najpierw wieś. Bogna już chodzi z kijem i mierzy, gdzie stanie studnia."
     }
    ]
   },
@@ -11413,14 +11449,14 @@ var e=`{
       }
      ],
      "who": "bartnik",
-     "text": "Pierwsza świeca. To moja sąsiadka. Zawsze musi być pierwsza."
+     "text": "Pierwsza świeca! To moja sąsiadka. Ona zawsze musiała być pierwsza."
     },
     {
      "backdrop": "village",
      "light": "night",
      "actors": [],
      "who": null,
-     "text": "Potem druga, trzecia i cała ulica. Ostatni zapalił dziadek od kota. Kot nadzorował.",
+     "text": "Potem zapłonęła druga, trzecia i cała ulica. Na końcu dziadek od kota. Kot siedział w oknie i pilnował.",
      "camera": "away"
     }
    ]
@@ -11448,7 +11484,7 @@ var e=`{
       }
      ],
      "who": "rajca",
-     "text": "Klucze! Są pod kapustą! Kapusta też jest!",
+     "text": "Klucze! Leżą tam, gdzie leżały! I kapusta jest!",
      "weather": "snow"
     },
     {
@@ -11470,7 +11506,7 @@ var e=`{
       }
      ],
      "who": "rajczyni",
-     "text": "Co to za białe leci z nieba? Mąka?",
+     "text": "A co to białe leci z nieba? Mąka?",
      "weather": "snow"
     },
     {
@@ -11488,7 +11524,7 @@ var e=`{
       }
      ],
      "who": "warcislaw",
-     "text": "Śnieg. Dziad opowiadał. Myśleliśmy, że pił.",
+     "text": "Śnieg. Dziad mi o nim opowiadał. Mówiliśmy mu, że za dużo pije.",
      "weather": "snow",
      "camera": "near"
     },
@@ -11497,7 +11533,7 @@ var e=`{
      "light": "dusk",
      "actors": [],
      "who": null,
-     "text": "Została stolica. Płatki topniały, zanim spadły na ziemię. Jeszcze.",
+     "text": "Została stolica. Płatki topniały, zanim dotknęły ziemi. Na razie.",
      "at": [
       46,
       55
@@ -11524,7 +11560,7 @@ var e=`{
       }
      ],
      "who": "kulbaka",
-     "text": "To jest wasza stolica? Ładna. Szkoda, że z drugiej strony muru.",
+     "text": "To jest wasza stolica? Piękna. Szkoda, że stoimy po złej stronie muru.",
      "weather": "snow"
     },
     {
@@ -11542,7 +11578,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "Ostatnio widziałem tę bramę od środka i biegiem.",
+     "text": "Ostatnio oglądałem tę bramę od środka i w biegu.",
      "weather": "snow"
     },
     {
@@ -11550,7 +11586,7 @@ var e=`{
      "light": "dusk",
      "actors": [],
      "who": null,
-     "text": "Kapitan Nordów siedzi w zamku. Zbuduj wieś za rzeką, zbierz wielką armię i odbij najpierw ratusz.",
+     "text": "Kapitan Nordów siedzi w zamku. Zbuduj wieś za rzeką, zbierz największą armię w tej wojnie i odbij najpierw ratusz.",
      "place": "rynek"
     }
    ]
@@ -11574,7 +11610,7 @@ var e=`{
       }
      ],
      "who": null,
-     "text": "W połowie bitwy zaczęło sypać tak, że nikt nie widział, kogo bije. Więc przestali.",
+     "text": "W połowie bitwy sypnęło tak gęsto, że nikt nie widział, kogo bije. Ludzie po kolei opuszczali broń.",
      "weather": "blizzard",
      "camera": "away"
     },
@@ -11629,7 +11665,7 @@ var e=`{
       }
      ],
      "who": "nord",
-     "text": "Zima. Bij się dalej, przynajmniej będzie nam ciepło.",
+     "text": "Zima. Podnieś miecz, człowieku z południa. Kto się bije, ten jeszcze nie zamarzł.",
      "weather": "blizzard",
      "camera": "near"
     }
@@ -11654,7 +11690,7 @@ var e=`{
       }
      ],
      "who": "kapitan",
-     "text": "Macie swoje miasto. Trzymajcie. My tylko chcieliśmy być gdzieś, gdzie jest ciepło.",
+     "text": "Bierzcie swoje miasto. Nie chcieliśmy złota. Chcieliśmy być tam, gdzie jest ciepło. I zabiliśmy to, co grzało.",
      "weather": "snow"
     },
     {
@@ -11676,7 +11712,7 @@ var e=`{
       }
      ],
      "who": "bogna",
-     "text": "Dzwony biją! Piekę placek na całe miasto. Kto ma opał?",
+     "text": "Dzwony biją! Piekę placek na całe miasto! Kto ma opał?",
      "weather": "snow"
     },
     {
@@ -11711,7 +11747,7 @@ var e=`{
       }
      ],
      "who": null,
-     "text": "Pies usiadł przy kościach smoka i patrzył na zatokę. Morze zamarzało od brzegu.",
+     "text": "Pies usiadł przy kościach smoka i patrzył na zatokę. Od brzegu rósł lód.",
      "weather": "snow",
      "camera": "near"
     },
@@ -11720,7 +11756,7 @@ var e=`{
      "light": "night",
      "actors": [],
      "who": null,
-     "text": "Tak skończyła się wojna. To, co przyszło potem, nie było wojną.",
+     "text": "Tak skończyła się wojna. To, co przyszło po niej, nie było wojną.",
      "at": [
       45,
       34
@@ -11760,7 +11796,7 @@ var e=`{
       }
      ],
      "who": "bogna",
-     "text": "Drzwi się nie otwierają. Okno też nie. Komin działa, ale nie będę przecież wychodzić kominem.",
+     "text": "Drzwi nie puszczają. Okno też nie. Kominem wychodzić nie będę, mam swoje lata i swoje biodra.",
      "weather": "snow"
     },
     {
@@ -11778,7 +11814,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "Dziadek mojego dziadka widział śnieg. Mówił, że to przereklamowane.",
+     "text": "Dziad mojego dziada widział śnieg. Mówił, że ładny.",
      "weather": "snow"
     },
     {
@@ -11797,7 +11833,7 @@ var e=`{
       }
      ],
      "who": "warcislaw",
-     "text": "Smoków nie ma, to i ciepła nie ma. Kto by pomyślał, że one grzały za darmo.",
+     "text": "Ładny. A smoków nie ma. Sto lat grzały nas za miskę śledzi i nikt im nie powiedział dziękuję.",
      "weather": "snow"
     },
     {
@@ -11805,7 +11841,7 @@ var e=`{
      "light": "day",
      "actors": [],
      "who": null,
-     "text": "Miasto potrzebuje opału, chleba i straży. Zacznij od wsi za rzeką, a miasto przeszukasz później.",
+     "text": "Miasto potrzebuje opału, chleba i straży. Zacznij od wsi za rzeką, a potem sprawdź, co się dzieje na cmentarzu.",
      "place": "rynek",
      "weather": "snow"
     }
@@ -11848,7 +11884,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "Mścisław? Chłopie, gdzieś ty był! Zimny jesteś jak… Zaraz.",
+     "text": "Mścisław? Chłopie, gdzieś ty był! Cały zimny jesteś, siadaj do… Zaraz.",
      "weather": "snow"
     },
     {
@@ -11910,7 +11946,7 @@ var e=`{
       }
      ],
      "who": "zdzichu",
-     "text": "Polegli wstają, bo ktoś ich woła. Panna Zimna siedzi w krypcie i nie lubi siedzieć sama.",
+     "text": "Polegli wstają, bo ktoś ich woła. W krypcie obudziła się Panna Zimna. Sto lat temu nikt nie przyszedł na jej wesele.",
      "weather": "snow"
     },
     {
@@ -11928,7 +11964,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "A nie można jej po prostu kogoś przedstawić?",
+     "text": "I teraz zaprasza?",
      "weather": "snow"
     },
     {
@@ -11946,7 +11982,7 @@ var e=`{
       }
      ],
      "who": "zdzichu",
-     "text": "Próbowali. Ma już całą salę.",
+     "text": "Teraz nie przyjmuje odmowy.",
      "weather": "snow"
     }
    ]
@@ -11970,7 +12006,7 @@ var e=`{
       }
      ],
      "who": "zdzichu",
-     "text": "Panna poszła spać. Oni nie. Czyli to nie ona ich obudziła.",
+     "text": "Panna śpi. A oni nie. To nie ona ich obudziła.",
      "weather": "snow"
     },
     {
@@ -12006,7 +12042,7 @@ var e=`{
       }
      ],
      "who": "zdzichu",
-     "text": "Tego co my. Usiąść przy ogniu.",
+     "text": "Tego, co my. Usiąść przy ogniu.",
      "weather": "snow",
      "camera": "near"
     },
@@ -12015,7 +12051,7 @@ var e=`{
      "light": "night",
      "actors": [],
      "who": null,
-     "text": "Na zatoce lód trzaskał od brzegu do brzegu. Od północy szło coś, co nie potrzebowało statków.",
+     "text": "W zatoce pękał lód, od brzegu do brzegu. Z północy szło coś, co nie potrzebowało statków.",
      "weather": "blizzard",
      "camera": "away"
     }
@@ -12041,7 +12077,7 @@ var e=`{
       }
      ],
      "who": "kapitan",
-     "text": "Przyszedłem bez topora. Został mi jeden but, więc proszę to docenić.",
+     "text": "Przyszedłem bez topora i w jednym bucie. Drugi spaliliśmy wczoraj.",
      "weather": "snow"
     },
     {
@@ -12077,7 +12113,7 @@ var e=`{
       }
      ],
      "who": "kapitan",
-     "text": "Nasza też się paliła. Sami podpaliliśmy, żeby było ciepło. Starczyło na trzy dni.",
+     "text": "Swoją spaliliśmy sami, żeby było ciepło. Starczyło na trzy noce.",
      "weather": "snow"
     },
     {
@@ -12095,7 +12131,7 @@ var e=`{
       }
      ],
      "who": "kapitan",
-     "text": "To nie była wojna. To była ucieczka z bronią w ręku. Teraz ono jest tutaj.",
+     "text": "To nie był najazd. To była ucieczka z bronią w ręku. A to, przed czym uciekaliśmy, jest już tutaj.",
      "weather": "snow",
      "camera": "near"
     },
@@ -12104,7 +12140,7 @@ var e=`{
      "light": "dusk",
      "actors": [],
      "who": null,
-     "text": "Rozstaje między trzema obozami. Zbuduj wieś, znajdź obóz Nordów i zapal wspólny ogień.",
+     "text": "Zbuduj wieś na rozstajach między trzema obozami, znajdź obóz Nordów i zapal wspólny ogień.",
      "place": "rozstaje",
      "weather": "snow"
     }
@@ -12155,7 +12191,7 @@ var e=`{
       }
      ],
      "who": "kapitan",
-     "text": "Drewno było nasze.",
+     "text": "Z mojego drewna.",
      "weather": "snow"
     },
     {
@@ -12177,7 +12213,7 @@ var e=`{
       }
      ],
      "who": "bogna",
-     "text": "A zupa moja. Kto się kłóci, ten zmywa.",
+     "text": "I z moją zupą. Kto się kłóci, ten myje garnki.",
      "weather": "snow"
     },
     {
@@ -12199,7 +12235,7 @@ var e=`{
       }
      ],
      "who": null,
-     "text": "Zmywali obaj. Od tamtej nocy nikt już nie pytał, kto zaczął.",
+     "text": "Myli obaj. Od tamtej nocy nikt już nie pytał, kto zaczął.",
      "weather": "snow",
      "camera": "away"
     }
@@ -12224,7 +12260,7 @@ var e=`{
       }
      ],
      "who": "kulbaka",
-     "text": "Na wschodzie za lasem trawa jest zielona. Moi piszą, że się opalają. Złośliwcy.",
+     "text": "Za lasem, u mnie, trawa zielona. Petro pisze, że chodzi boso. Boso!",
      "weather": "snow"
     },
     {
@@ -12242,7 +12278,7 @@ var e=`{
       }
      ],
      "who": "kapitan",
-     "text": "Weźmiecie nas?",
+     "text": "Weźmiecie i nas?",
      "weather": "snow"
     },
     {
@@ -12260,7 +12296,7 @@ var e=`{
       }
      ],
      "who": "bogna",
-     "text": "Weźmiemy wszystkich. Ale każdy niesie swoją łyżkę.",
+     "text": "Wszystkich. Tylko łyżkę każdy niesie swoją.",
      "weather": "snow"
     }
    ]
@@ -12296,7 +12332,7 @@ var e=`{
       }
      ],
      "who": "bogna",
-     "text": "Czterysta wozów, dwie krowy i jeden klawesyn. Nikt się nie przyznaje do klawesynu.",
+     "text": "Czterysta wozów, dwie krowy i jeden klawesyn. Do klawesynu nikt się nie przyznaje.",
      "weather": "snow"
     },
     {
@@ -12314,7 +12350,7 @@ var e=`{
       }
      ],
      "who": "warcislaw",
-     "text": "Postój robimy przy ogniskach. Kto zaśnie dalej, ten rano idzie z tamtymi.",
+     "text": "Postój tylko przy ogniskach. Kto zaśnie z dala od ognia, ten rano pójdzie z tamtymi.",
      "weather": "snow"
     },
     {
@@ -12322,7 +12358,7 @@ var e=`{
      "light": "day",
      "actors": [],
      "who": null,
-     "text": "Najpierw zapasy, kożuchy i wojsko. Potem idziecie od ogniska do ogniska i na żadnym nie wolno się spieszyć.",
+     "text": "Zbierz zapasy, kożuchy i wojsko, a potem prowadź kolumnę od ogniska do ogniska. Nikogo nie zostawiamy.",
      "place": "pierwsze",
      "weather": "snow"
     }
@@ -12347,7 +12383,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "Tu powinna być wieś.",
+     "text": "Tu powinno być Przylesie.",
      "weather": "snow"
     },
     {
@@ -12365,7 +12401,7 @@ var e=`{
       }
      ],
      "who": "bogna",
-     "text": "Jest. Stoimy na niej. Pod nami jest mój komin.",
+     "text": "Jest. Stoimy na nim. To, o co się potykasz, to mój komin.",
      "weather": "snow",
      "camera": "near"
     },
@@ -12384,7 +12420,7 @@ var e=`{
       }
      ],
      "who": null,
-     "text": "Bogna zostawiła na śniegu klucz do chałupy. Na wypadek, gdyby ktoś wrócił pierwszy.",
+     "text": "Bogna położyła na śniegu klucz od chałupy. Gdyby ktoś wrócił pierwszy.",
      "weather": "snow"
     }
    ]
@@ -12408,7 +12444,7 @@ var e=`{
       }
      ],
      "who": "bartnik",
-     "text": "Będę dzwonił, aż przejdzie ostatni wóz. W nocy ludzie idą za dźwiękiem.",
+     "text": "Będę bił w dzwon, aż przejdzie ostatni wóz. W zamieci ludzie idą za dźwiękiem.",
      "weather": "blizzard"
     },
     {
@@ -12426,7 +12462,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "A tamci?",
+     "text": "A jeśli tamci też pójdą?",
      "weather": "blizzard"
     },
     {
@@ -12444,7 +12480,7 @@ var e=`{
       }
      ],
      "who": "bartnik",
-     "text": "Tamci fałszują. Poznam po rytmie.",
+     "text": "To będę bił, aż ich wszystkich pozdejmujecie. Ręce mam zdrowe.",
      "weather": "blizzard"
     }
    ]
@@ -12468,7 +12504,7 @@ var e=`{
       }
      ],
      "who": "warcislaw",
-     "text": "Przeszli wszyscy. Policzyłem dwa razy, bo za pierwszym razem doliczyłem krowy.",
+     "text": "Przeszli wszyscy. Liczyłem dwa razy i wyszło mi o trzech za dużo. Stoją za wozem, czapki na oczach, i myślą, że teść ślepy.",
      "weather": "snow"
     },
     {
@@ -12476,7 +12512,7 @@ var e=`{
      "light": "dusk",
      "actors": [],
      "who": null,
-     "text": "Przed nimi została już tylko przecinka. Za nimi nie został nikt, kto by oddychał.",
+     "text": "Przed nimi została tylko przecinka. Za nimi nie oddychał już nikt.",
      "at": [
       74,
       72
@@ -12504,7 +12540,7 @@ var e=`{
       }
      ],
      "who": "kulbaka",
-     "text": "Pamiętasz ten fort? Odbiłeś mi go. Dalej jestem obrażony.",
+     "text": "Poznajesz fort? To ten, który mi zabraliście. Dalej jestem obrażony.",
      "weather": "blizzard"
     },
     {
@@ -12522,7 +12558,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "Teraz trzymamy go razem. Wozy przechodzą za naszymi plecami.",
+     "text": "Teraz trzymamy go razem. Wozy przejdą za naszymi plecami.",
      "weather": "blizzard"
     },
     {
@@ -12559,7 +12595,7 @@ var e=`{
       }
      ],
      "who": null,
-     "text": "Ostatni wóz minął bramę. Ktoś musi podtrzymać ogień, dopóki nie zniknie za zakrętem.",
+     "text": "Ostatni wóz minął bramę. Ktoś musi dokładać do ognia, dopóki kolumna nie zniknie za zakrętem.",
      "weather": "blizzard"
     },
     {
@@ -12581,7 +12617,7 @@ var e=`{
       }
      ],
      "who": "kapitan",
-     "text": "Ja zostanę. Raz w życiu chcę czegoś nie podbijać, tylko bronić.",
+     "text": "Ja zostanę. Całe życie coś zdobywałem. Raz chciałbym czegoś obronić.",
      "weather": "blizzard"
     },
     {
@@ -12603,7 +12639,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "Bez rozkazu? Wykluczone. Zostaję ja i napiszę z tego raport.",
+     "text": "Wykluczone. To nasz fort i moja warta. Zostaję ja.",
      "weather": "blizzard",
      "choices": [
       {
@@ -12631,7 +12667,7 @@ var e=`{
      "light": "night",
      "actors": [],
      "who": null,
-     "text": "Długo widzieli za sobą światło fortu. Kapitan śpiewał po nordycku, okropnie i do końca.",
+     "text": "Długo widzieli za sobą światło fortu. Kapitan śpiewał po swojemu, fałszywie i na całe gardło.",
      "weather": "blizzard",
      "only": {
       "flag": "zostal-kapitan"
@@ -12642,7 +12678,7 @@ var e=`{
      "light": "night",
      "actors": [],
      "who": null,
-     "text": "Długo widzieli za sobą światło fortu. Ktoś miarowo wybijał godziny, jak na warcie.",
+     "text": "Długo widzieli za sobą światło fortu. Co godzinę ktoś uderzał w tarczę, jak na warcie.",
      "weather": "blizzard",
      "only": {
       "flag": "zostal-spytko"
@@ -12653,7 +12689,7 @@ var e=`{
      "light": "night",
      "actors": [],
      "who": null,
-     "text": "Długo widzieli za sobą światło fortu. Dwa głosy kłóciły się, kto dokłada drewna.",
+     "text": "Długo widzieli za sobą światło fortu. Dwa głosy kłóciły się, czyja kolej iść po drewno.",
      "weather": "blizzard",
      "only": {
       "flag": "zostali-obaj"
@@ -12664,7 +12700,7 @@ var e=`{
      "light": "day",
      "actors": [],
      "who": null,
-     "text": "A potem śnieg się skończył. Tak po prostu, jak linia na podłodze.",
+     "text": "A potem śnieg się skończył. Równo, jakby ktoś uciął go nożem.",
      "at": [
       84,
       72
@@ -12687,7 +12723,7 @@ var e=`{
       }
      ],
      "who": null,
-     "text": "Pies stanął na granicy śniegu, powąchał i pobiegł.",
+     "text": "Pies stanął na skraju śniegu, powąchał i pobiegł.",
      "camera": "near"
     },
     {
@@ -12705,7 +12741,7 @@ var e=`{
       }
      ],
      "who": "bogna",
-     "text": "Trawa. Prawdziwa! Nikt nie wchodzi w butach!"
+     "text": "Trawa. Ludzie, trawa! Buty zdejmować, nie deptać!"
     },
     {
      "backdrop": "steppe",
@@ -12722,14 +12758,14 @@ var e=`{
       }
      ],
      "who": "kulbaka",
-     "text": "Witajcie u nas. Zasady są proste: konia nie obrażamy, a sąsiada tylko w niedzielę."
+     "text": "Witajcie u mnie. Zasady są dwie: konia się nie obraża, a gościa się karmi, aż poprosi o litość."
     },
     {
      "backdrop": "map",
      "light": "day",
      "actors": [],
      "who": null,
-     "text": "Ostatnia wieś i pierwsza, z której nie trzeba uciekać. Zbuduj ją tak, żeby została.",
+     "text": "To ostatnia wieś i pierwsza, z której nie trzeba będzie uciekać. Zbuduj ją tak, żeby została.",
      "place": "trawa"
     }
    ]
@@ -12754,7 +12790,7 @@ var e=`{
       }
      ],
      "who": "kapitan",
-     "text": "Przepraszam za spóźnienie. Ogień się wypalił, a ja nie.",
+     "text": "Wybaczcie spóźnienie. Ogień się wypalił, a ja jakoś nie.",
      "only": {
       "flag": "zostal-kapitan"
      }
@@ -12775,7 +12811,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "Melduję powrót. Raport ma czterdzieści stron. Trzydzieści osiem to skargi na mróz.",
+     "text": "Melduję powrót z warty. Strat nie ma, jeśli nie liczyć czapki.",
      "only": {
       "flag": "zostal-spytko"
      }
@@ -12801,7 +12837,7 @@ var e=`{
       }
      ],
      "who": "wachmistrz",
-     "text": "Melduję powrót w składzie dwóch osób i jednej wspólnej łyżki.",
+     "text": "Meldujemy powrót z warty. Dwóch ludzi, jeden koc. Proszę nie pytać.",
      "only": {
       "flag": "zostali-obaj"
      }
@@ -12817,7 +12853,7 @@ var e=`{
       }
      ],
      "who": "bogna",
-     "text": "Zupa jest ciepła. Czekała na was od wtorku.",
+     "text": "Siadać. Zupa stoi na ogniu od tygodnia. Dolewałam.",
      "camera": "near"
     }
    ]
@@ -12866,7 +12902,7 @@ var e=`{
       }
      ],
      "who": "warcislaw",
-     "text": "Więcej piasku. A potem ktoś, kto powie, że to jego piasek."
+     "text": "Więcej piasku. A dalej pewnie ktoś, kto powie, że to jego piasek."
     },
     {
      "backdrop": "desert",
@@ -12886,7 +12922,7 @@ var e=`{
      "light": "day",
      "actors": [],
      "who": null,
-     "text": "Tak Liya znalazła nowy dom. Stary czeka pod śniegiem, z kluczem na wierzchu.",
+     "text": "Tak Liya znalazła nowy dom. Stary czeka pod śniegiem, a klucz leży na wierzchu.",
      "at": [
       90,
       100
@@ -12895,5 +12931,4 @@ var e=`{
    ]
   }
  ]
-}
-`;export{e as default};
+}`;export{e as default};
