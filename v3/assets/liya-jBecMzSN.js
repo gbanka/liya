@@ -102,7 +102,7 @@ var e=`{
   },
   {
    "id": "wiedzma",
-   "name": "Ciotka Kurzajka",
+   "name": "Stara Mora",
    "figure": "wiedzma-walk0"
   },
   {
@@ -7281,7 +7281,7 @@ var e=`{
       {
        "kind": "say",
        "who": "bartnik",
-       "text": "Rzeka wezbrała, most grozi zawaleniem! Tragarze nie przejdą. Wojsko przy bramie ma tylko to, co wzięło ze sobą."
+       "text": "Rzeka wezbrała i zalała drogę na most! Tragarze nie przejdą. Wojsko przy bramie ma tylko to, co wzięło ze sobą."
       }
      ]
     },
@@ -7920,7 +7920,7 @@ var e=`{
     },
     {
      "id": "wiedzma",
-     "text": "Pokonaj Ciotkę Kurzajkę",
+     "text": "Pokonaj Starą Morę",
      "when": {
       "kind": "slain",
       "beast": "wiedzma",
