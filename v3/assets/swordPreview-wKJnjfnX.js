@@ -1,4 +1,4 @@
-import{N as e,c as t,s as n}from"./models-DHFKaQMf.js";/* empty css                      */var r=document.createElement(`main`);document.body.replaceChildren(r),r.innerHTML=`
+import{N as e,c as t,s as n}from"./models-B_2x-uiu.js";/* empty css                      */var r=document.createElement(`main`);document.body.replaceChildren(r),r.innerHTML=`
   <header><span>LIYA &nbsp; / &nbsp; PIECHOTA</span><a href="./">Przejdź do gry ↗</a></header>
   <h1>Miecznik w kirysie</h1>
   <section><canvas width="840" height="570" aria-label="Miecznik w zbroi płytowej"></canvas>
